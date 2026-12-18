@@ -1,0 +1,2657 @@
+{
+ "cited_statements": [
+  "Definition 16.5 (Shape bound)",
+  "Lemma 16.7 (a sum over P_j), which ties the column cutoff to these exponents"
+ ],
+ "module": "modules/03_cm_bishape_part3",
+ "numfmt_self_check": {
+  "estimate_rounds_near": "0.3333",
+  "interval_lower_endpoint": "1.000",
+  "interval_upper_endpoint": "2.000",
+  "ln_1234_5": "7.11842130879",
+  "log2_3329_lower": "11.7008731551",
+  "log2_3329_upper": "11.7008731552",
+  "lower_of_negative": "-0.3334",
+  "lower_of_one_minus_2_to_minus_400": "0.99999999",
+  "lower_rounds_down": "0.3333",
+  "sig_digits_above_double_precision": "0.3333333333333333333333333333333333333334",
+  "upper_of_negative": "-0.3333",
+  "upper_of_one_plus_2_to_minus_400": "1.0000001",
+  "upper_rounds_up": "0.3334",
+  "zero": "0"
+ },
+ "off_diagonal_cm_closure": {
+  "ambient_module_scope": "free_R_module_with_rational_place_independent_det",
+  "proved_in_this_release": true,
+  "ring_scope": "power_of_two_cyclotomic_Z_zeta_2n_n_ge_2",
+  "verified_ranks_example": [
+   3,
+   5,
+   7,
+   9
+  ]
+ },
+ "off_diagonal_cm_closure_scope_notes": {
+  "hypotheses_each_consuming_row_must_check": [
+   "power_of_two_cyclotomic",
+   "ambient_steinitz_free",
+   "rational_place_independent_det",
+   "stage_margin_certified"
+  ],
+  "open_boundaries": [
+   "odd-conductor cyclotomic fields, where no unit of the ring squares to -1 and the division-free two-term lift is therefore unavailable",
+   "a non-free ambient module, where the Steinitz class is nonzero and the freeness the lift uses does not hold"
+  ],
+  "section_4_5_requires_uniform_sampler_error_bound": true,
+  "step_image_indices_depend_on_the_chosen_normalization": true
+ },
+ "paper_anchor": "01-quasi-polynomial-quantum-algorithms.pdf at 6bb031d7ecd6",
+ "schema_version": "1.0",
+ "section": "1-4. Exponent ladder, freeness and determinant certificates, the off-diagonal obstruction, and the off-diagonal CM Hermitian closure",
+ "section_1_closed_forms_all_agree": true,
+ "section_1_exponent_ladder": [
+  {
+   "exponent_ratio_decimal": 2.25,
+   "exponent_ratio_real_over_bishape": "9/4",
+   "grassmannian_bishape_route": 12,
+   "grassmannian_real_route": 25,
+   "leading_cost_ratio_at_fixed_cutoff": 5.0625,
+   "part3_rank_r": 5,
+   "positive_roots_bishape_agrees": true,
+   "positive_roots_bishape_closed_form_r_times_r_minus_1": 20,
+   "positive_roots_bishape_route": 20,
+   "positive_roots_real_agrees": true,
+   "positive_roots_real_closed_form_r_times_2r_minus_1": 45,
+   "positive_roots_real_route": 45,
+   "restricted_rank_delta_equals_2r": 10,
+   "serves": "ML-KEM-512 and Ring-LWE-256 at module rank 2 with 2 samples"
+  },
+  {
+   "exponent_ratio_decimal": 2.16667,
+   "exponent_ratio_real_over_bishape": "13/6",
+   "grassmannian_bishape_route": 24,
+   "grassmannian_real_route": 49,
+   "leading_cost_ratio_at_fixed_cutoff": 4.69444,
+   "part3_rank_r": 7,
+   "positive_roots_bishape_agrees": true,
+   "positive_roots_bishape_closed_form_r_times_r_minus_1": 42,
+   "positive_roots_bishape_route": 42,
+   "positive_roots_real_agrees": true,
+   "positive_roots_real_closed_form_r_times_2r_minus_1": 91,
+   "positive_roots_real_route": 91,
+   "restricted_rank_delta_equals_2r": 14,
+   "serves": "ML-KEM-768, and ML-DSA-44 unrounded at subsampling 2"
+  },
+  {
+   "exponent_ratio_decimal": 2.125,
+   "exponent_ratio_real_over_bishape": "17/8",
+   "grassmannian_bishape_route": 40,
+   "grassmannian_real_route": 81,
+   "leading_cost_ratio_at_fixed_cutoff": 4.51562,
+   "part3_rank_r": 9,
+   "positive_roots_bishape_agrees": true,
+   "positive_roots_bishape_closed_form_r_times_r_minus_1": 72,
+   "positive_roots_bishape_route": 72,
+   "positive_roots_real_agrees": true,
+   "positive_roots_real_closed_form_r_times_2r_minus_1": 153,
+   "positive_roots_real_route": 153,
+   "restricted_rank_delta_equals_2r": 18,
+   "serves": "ML-KEM-1024, and ML-DSA-44 unrounded at subsampling 4"
+  },
+  {
+   "exponent_ratio_decimal": 2.5,
+   "exponent_ratio_real_over_bishape": "5/2",
+   "grassmannian_bishape_route": 4,
+   "grassmannian_real_route": 9,
+   "leading_cost_ratio_at_fixed_cutoff": 6.25,
+   "part3_rank_r": 3,
+   "positive_roots_bishape_agrees": true,
+   "positive_roots_bishape_closed_form_r_times_r_minus_1": 6,
+   "positive_roots_bishape_route": 6,
+   "positive_roots_real_agrees": true,
+   "positive_roots_real_closed_form_r_times_2r_minus_1": 15,
+   "positive_roots_real_route": 15,
+   "restricted_rank_delta_equals_2r": 6,
+   "serves": "FHE Ring-LWE at module rank 1 with 1 sample"
+  }
+ ],
+ "section_1_finding": {
+  "caveat": "This is the exponent only. Whether the bi-shape route is available at a given target depends on hypotheses on the module that this section does not address, and the cutoff D also moves between the two routes. A smaller exponent here is not on its own a cost improvement.",
+  "statement": "At every rank of interest the bi-shape route carries r(r - 1) positive roots against r(2r - 1) for the restricted-scalars route, a ratio of (2r - 1)/(r - 1), which is 9/4 at r = 5, 13/6 at r = 7 and 17/8 at r = 9. Since the leading cost term goes as the square of the exponent at a fixed column cutoff, that is a factor of about 5.06, 4.69 and 4.52 respectively."
+ },
+ "section_2_basis_identity_generality": {
+  "depends_on_the_matrix_A": false,
+  "does_not_establish": "that a complete induction runs on a transformed input, nor anything about ranks or shapes beyond the primal hypotheses",
+  "statement": "For every A, rank and modulus over the stated ring, [[I, 0], [-A, q I]] is a basis of the primal lattice, because y = -A x + q z determines z uniquely for each lattice point",
+  "tested_parameter_sets_are_spot_checks_of_a_general_fact": true
+ },
+ "section_2_finding": {
+  "all_certificates_pass": true,
+  "scope_limit": "Unweighted primal Module-LWE lattices only (the separate Kannan certificate in this report covers their unweighted graph extension). Coordinate-weighted Module-SIS lattices, general dualised modules, and non-free ambient projective modules lie outside the scope of the proof given here.",
+  "statement": "For the primal Module-LWE lattice the matrix [[I, 0], [-A, q I]] is a basis, verified by matching its absolute determinant in the coefficient embedding against the index q^(m n) that surjectivity of the congruence map forces. So the lattice is free of rank d + m and its determinant is q^m, a positive rational integer with the same absolute value at every place. Both hypotheses the CM route needs therefore hold at every primal target in this release, by exhibited basis rather than by assumption."
+ },
+ "section_2_finding_kannan_hypotheses_hold": true,
+ "section_2_freeness_certificates": [
+  {
+   "absolute_determinant_of_basis": "83521",
+   "det_R_of_basis": "q^m = 17",
+   "determinant_is_positive_rational_integer": true,
+   "determinant_matches_index": true,
+   "determinant_place_independent": true,
+   "hypotheses_for_cm_route_hold": true,
+   "index_of_lambda_in_free_module": "q^(m n) = 83521",
+   "lattice_is_free_of_rank_d_plus_m": true,
+   "lattice_z_dimension": 8,
+   "module_rank_d": 1,
+   "modulus_q": 17,
+   "ring_degree_n": 4,
+   "samples_m": 1
+  },
+  {
+   "absolute_determinant_of_basis": "6975757441",
+   "det_R_of_basis": "q^m = 289",
+   "determinant_is_positive_rational_integer": true,
+   "determinant_matches_index": true,
+   "determinant_place_independent": true,
+   "hypotheses_for_cm_route_hold": true,
+   "index_of_lambda_in_free_module": "q^(m n) = 6975757441",
+   "lattice_is_free_of_rank_d_plus_m": true,
+   "lattice_z_dimension": 16,
+   "module_rank_d": 2,
+   "modulus_q": 17,
+   "ring_degree_n": 4,
+   "samples_m": 2
+  },
+  {
+   "absolute_determinant_of_basis": "665416609183179841",
+   "det_R_of_basis": "q^m = 169",
+   "determinant_is_positive_rational_integer": true,
+   "determinant_matches_index": true,
+   "determinant_place_independent": true,
+   "hypotheses_for_cm_route_hold": true,
+   "index_of_lambda_in_free_module": "q^(m n) = 665416609183179841",
+   "lattice_is_free_of_rank_d_plus_m": true,
+   "lattice_z_dimension": 32,
+   "module_rank_d": 2,
+   "modulus_q": 13,
+   "ring_degree_n": 8,
+   "samples_m": 2
+  }
+ ],
+ "section_2_kannan_finding": {
+  "all_certificates_hold": true,
+  "generality": "The primal basis identity recorded beside this one holds for every matrix, rank and modulus over the stated ring, and the splitting argument holds for every free primal lattice and every nonzero rational weight. So the conclusion covers the deployed parameter sets, not only the instances tested here, which are spot checks of a general fact. The weight used in the checks is one fixed rational; the consuming modules' weights are rationals too, which is the only property used.",
+  "negative_control": {
+   "certificate_refuses_at_zero_weight": true,
+   "weight_used": "0",
+   "why": "At weight zero the adjoined generator lies inside the primal part, so the quotient is not free of rank one and the sequence has nothing to split. The determinant would also be zero."
+  },
+  "scope_limit": "Coordinate-weighted Module-SIS lattices, general dualised modules, and non-free ambient projective modules lie outside the scope of the proof given here: their Steinitz class and place-independent rational determinant must be established separately (for example, Module 06 Theorem M06.5(a) supplies explicit free bases and rational determinant certificates for its weighted Module-SIS primal module and trace dual).",
+  "statement": "Part 3 descends on the Kannan-embedded module, so the freeness and determinant hypotheses have to hold there and not only on the primal lattice. They do. The Kannan embedding is an extension of the primal lattice by a free rank-one quotient, which splits, so the Kannan-embedded module is free of rank one more; and its determinant is the primal determinant times the Kannan weight, which is a positive rational and therefore place-independent whenever the weight is. No new assumption enters.",
+  "why_this_matters_downstream": "The closure contract this module publishes names a free ambient module with a rational place-independent determinant as its scope. Without this certificate a consumer could not tell whether the module its own rows live on is inside that scope, and every such row would stay conditional on a hypothesis that in fact holds."
+ },
+ "section_2_kannan_freeness_certificates": [
+  {
+   "det_R_of_kannan_basis": "q^m w = 67779/200",
+   "determinant_is_positive_rational": true,
+   "determinant_place_independent": true,
+   "extension_by_a_free_rank_one_quotient_splits": true,
+   "hypotheses_for_cm_route_hold_at_the_kannan_module": true,
+   "kannan_module_is_free_of_rank_d_plus_m_plus_one": true,
+   "kannan_rank_d_plus_m_plus_one": 3,
+   "kannan_weight_w": "3987/200",
+   "module_rank_d": 1,
+   "modulus_q": 17,
+   "primal_certificate_holds": true,
+   "primal_rank_d_plus_m": 2,
+   "ring_degree_n": 4,
+   "samples_m": 1,
+   "weight_is_a_nonzero_rational": true
+  },
+  {
+   "det_R_of_kannan_basis": "q^m w = 1152243/200",
+   "determinant_is_positive_rational": true,
+   "determinant_place_independent": true,
+   "extension_by_a_free_rank_one_quotient_splits": true,
+   "hypotheses_for_cm_route_hold_at_the_kannan_module": true,
+   "kannan_module_is_free_of_rank_d_plus_m_plus_one": true,
+   "kannan_rank_d_plus_m_plus_one": 5,
+   "kannan_weight_w": "3987/200",
+   "module_rank_d": 2,
+   "modulus_q": 17,
+   "primal_certificate_holds": true,
+   "primal_rank_d_plus_m": 4,
+   "ring_degree_n": 4,
+   "samples_m": 2,
+   "weight_is_a_nonzero_rational": true
+  },
+  {
+   "det_R_of_kannan_basis": "q^m w = 673803/200",
+   "determinant_is_positive_rational": true,
+   "determinant_place_independent": true,
+   "extension_by_a_free_rank_one_quotient_splits": true,
+   "hypotheses_for_cm_route_hold_at_the_kannan_module": true,
+   "kannan_module_is_free_of_rank_d_plus_m_plus_one": true,
+   "kannan_rank_d_plus_m_plus_one": 5,
+   "kannan_weight_w": "3987/200",
+   "module_rank_d": 2,
+   "modulus_q": 13,
+   "primal_certificate_holds": true,
+   "primal_rank_d_plus_m": 4,
+   "ring_degree_n": 8,
+   "samples_m": 2,
+   "weight_is_a_nonzero_rational": true
+  }
+ ],
+ "section_3_block_coverage_at_weight_2_2_by_rank": [
+  {
+   "alternating_square_dimension": 1225,
+   "alternating_square_imposes_no_condition": false,
+   "alternating_square_is_irreducible": false,
+   "alternating_square_is_zero": false,
+   "alternating_square_leading_constituent_dimension": 1050,
+   "cartan_square_dimension": 490,
+   "diagonal_blocks_cover_target_at_this_squaring": false,
+   "highest_weight": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "obstruction_established": true,
+   "scope": "one squaring step only; not a statement about the induction",
+   "symmetric_square_dimension": 1275,
+   "symmetric_square_is_irreducible": false,
+   "target_dimension": 3126250,
+   "two_term_identity_holds": true,
+   "verdict": "obstructed at this squaring: at least one nonzero square is reducible, so the diagonal total is strictly below the target and any induction through this step must carry off-diagonal pairs",
+   "weyl_module_dimension_D": 50
+  },
+  {
+   "alternating_square_dimension": 19110,
+   "alternating_square_imposes_no_condition": false,
+   "alternating_square_is_irreducible": false,
+   "alternating_square_is_zero": false,
+   "alternating_square_leading_constituent_dimension": 14700,
+   "cartan_square_dimension": 5292,
+   "diagonal_blocks_cover_target_at_this_squaring": false,
+   "highest_weight": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obstruction_established": true,
+   "scope": "one squaring step only; not a statement about the induction",
+   "symmetric_square_dimension": 19306,
+   "symmetric_square_is_irreducible": false,
+   "target_dimension": 737913736,
+   "two_term_identity_holds": true,
+   "verdict": "obstructed at this squaring: at least one nonzero square is reducible, so the diagonal total is strictly below the target and any induction through this step must carry off-diagonal pairs",
+   "weyl_module_dimension_D": 196
+  },
+  {
+   "alternating_square_dimension": 145530,
+   "alternating_square_imposes_no_condition": false,
+   "alternating_square_is_irreducible": false,
+   "alternating_square_is_zero": false,
+   "alternating_square_leading_constituent_dimension": 103950,
+   "cartan_square_dimension": 32670,
+   "diagonal_blocks_cover_target_at_this_squaring": false,
+   "highest_weight": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obstruction_established": true,
+   "scope": "one squaring step only; not a statement about the induction",
+   "symmetric_square_dimension": 146070,
+   "symmetric_square_is_irreducible": false,
+   "target_dimension": 42515425800,
+   "two_term_identity_holds": true,
+   "verdict": "obstructed at this squaring: at least one nonzero square is reducible, so the diagonal total is strictly below the target and any induction through this step must carry off-diagonal pairs",
+   "weyl_module_dimension_D": 540
+  }
+ ],
+ "section_3_cross_validation_rank_two_family": [
+  {
+   "closed_form_says_closes": true,
+   "general_criterion_says_closes": true,
+   "m": 0,
+   "off_diagonal_gap_by_closed_form": 0,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 1
+  },
+  {
+   "closed_form_says_closes": true,
+   "general_criterion_says_closes": true,
+   "m": 1,
+   "off_diagonal_gap_by_closed_form": 0,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 2
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 2,
+   "off_diagonal_gap_by_closed_form": 10,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 3
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 3,
+   "off_diagonal_gap_by_closed_form": 52,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 4
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 4,
+   "off_diagonal_gap_by_closed_form": 160,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 5
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 5,
+   "off_diagonal_gap_by_closed_form": 380,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 6
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 6,
+   "off_diagonal_gap_by_closed_form": 770,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 7
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 7,
+   "off_diagonal_gap_by_closed_form": 1400,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 8
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 8,
+   "off_diagonal_gap_by_closed_form": 2352,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 9
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 9,
+   "off_diagonal_gap_by_closed_form": 3720,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 10
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 10,
+   "off_diagonal_gap_by_closed_form": 5610,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 11
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 11,
+   "off_diagonal_gap_by_closed_form": 8140,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 12
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 12,
+   "off_diagonal_gap_by_closed_form": 11440,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 13
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 13,
+   "off_diagonal_gap_by_closed_form": 15652,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 14
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 14,
+   "off_diagonal_gap_by_closed_form": 20930,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 15
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 15,
+   "off_diagonal_gap_by_closed_form": 27440,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 16
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 16,
+   "off_diagonal_gap_by_closed_form": 35360,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 17
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 17,
+   "off_diagonal_gap_by_closed_form": 44880,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 18
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 18,
+   "off_diagonal_gap_by_closed_form": 56202,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 19
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 19,
+   "off_diagonal_gap_by_closed_form": 69540,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 20
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 20,
+   "off_diagonal_gap_by_closed_form": 85120,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 21
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 21,
+   "off_diagonal_gap_by_closed_form": 103180,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 22
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 22,
+   "off_diagonal_gap_by_closed_form": 123970,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 23
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 23,
+   "off_diagonal_gap_by_closed_form": 147752,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 24
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 24,
+   "off_diagonal_gap_by_closed_form": 174800,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 25
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 25,
+   "off_diagonal_gap_by_closed_form": 205400,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 26
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 26,
+   "off_diagonal_gap_by_closed_form": 239850,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 27
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 27,
+   "off_diagonal_gap_by_closed_form": 278460,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 28
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 28,
+   "off_diagonal_gap_by_closed_form": 321552,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 29
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 29,
+   "off_diagonal_gap_by_closed_form": 369460,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 30
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 30,
+   "off_diagonal_gap_by_closed_form": 422530,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 31
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 31,
+   "off_diagonal_gap_by_closed_form": 481120,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 32
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 32,
+   "off_diagonal_gap_by_closed_form": 545600,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 33
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 33,
+   "off_diagonal_gap_by_closed_form": 616352,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 34
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 34,
+   "off_diagonal_gap_by_closed_form": 693770,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 35
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 35,
+   "off_diagonal_gap_by_closed_form": 778260,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 36
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 36,
+   "off_diagonal_gap_by_closed_form": 870240,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 37
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 37,
+   "off_diagonal_gap_by_closed_form": 970140,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 38
+  },
+  {
+   "closed_form_says_closes": false,
+   "general_criterion_says_closes": false,
+   "m": 38,
+   "off_diagonal_gap_by_closed_form": 1078402,
+   "routes_agree": true,
+   "weyl_module_dimension_D": 39
+  }
+ ],
+ "section_3_exact_shortfall_at_the_release_weights": [
+  {
+   "constituent_dimensions": [
+    490,
+    1050,
+    560,
+    210,
+    175,
+    15
+   ],
+   "constituent_dimensions_sum_to_D_squared": true,
+   "constituent_shapes": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3,
+     1
+    ],
+    [
+     4,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "diagonal_total": 1731150,
+   "exact_off_diagonal_shortfall": 1395100,
+   "highest_weight": "(2, 2) padded to this rank",
+   "rank": 5,
+   "shortfall_is_positive": true,
+   "target_dimension": 3126250,
+   "weyl_module_dimension_D": 50
+  },
+  {
+   "constituent_dimensions": [
+    5292,
+    14700,
+    8820,
+    4704,
+    4410,
+    490
+   ],
+   "constituent_dimensions_sum_to_D_squared": true,
+   "constituent_shapes": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3,
+     1
+    ],
+    [
+     4,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "diagonal_total": 363703480,
+   "exact_off_diagonal_shortfall": 374210256,
+   "highest_weight": "(2, 2) padded to this rank",
+   "rank": 7,
+   "shortfall_is_positive": true,
+   "target_dimension": 737913736,
+   "weyl_module_dimension_D": 196
+  },
+  {
+   "constituent_dimensions": [
+    32670,
+    103950,
+    66528,
+    41580,
+    41580,
+    5292
+   ],
+   "constituent_dimensions_sum_to_D_squared": true,
+   "constituent_shapes": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     3,
+     1
+    ],
+    [
+     4,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     2
+    ]
+   ],
+   "diagonal_total": 19784704248,
+   "exact_off_diagonal_shortfall": 22730721552,
+   "highest_weight": "(2, 2) padded to this rank",
+   "rank": 9,
+   "shortfall_is_positive": true,
+   "target_dimension": 42515425800,
+   "weyl_module_dimension_D": 540
+  }
+ ],
+ "section_3_finding": {
+  "all_identities_verified_two_ways": true,
+  "block_structure_behind_the_identity": "Under the signed interchange of the two tensor factors the complexified Sym^2 of the bi-shape space has exactly two blocks, End(Sym^2 L) and End(Lambda^2 L), up to dual conventions, whose dimensions are the two squares in the identity. A diagonal construction keeps the endomorphisms of each irreducible summand and so omits the cross maps Hom(L_alpha, L_beta) between distinct summands. The deficit is exactly the dimension of those cross maps.",
+  "consequence": "Where a nonzero square is reducible, diagonal bi-shapes provably do not span the target at that squaring. All three targets in this release, two columns at ranks 5, 7 and 9, are obstructed on this criterion, established without computing a single Littlewood-Richardson coefficient. The consequence is positive rather than negative: any induction that gets through these steps MUST carry the off-diagonal same-parity sesquilinear pairs, so this section is what rules out the cheaper diagonal-only shortcut and justifies paying for the off-diagonal construction.",
+  "dimension_alone_does_not_decide": "Sym^4 of the rank-two standard module and the rank-five standard module both have dimension 5, and the criterion gives opposite verdicts: the first is obstructed, the second is covered. So no correct argument reads the verdict off D, and the rank-two closed form below does not transfer to other weights.",
+  "general_criterion": "For any irreducible L, diagonal bi-shapes cover the target at one squaring if and only if every nonzero square among Sym^2 L and Lambda^2 L is irreducible. This follows from the identity D^2 (D^2 + 1) / 2 = (dim Sym^2 L)^2 + (dim Lambda^2 L)^2 together with the fact that refining a decomposition strictly lowers the sum of squared dimensions. Irreducibility of Sym^2 L is decided by one Weyl dimension evaluation, since the Cartan square L_(2 lambda) has multiplicity one in it.",
+  "ml_kem_targets_all_obstructed": true,
+  "off_diagonal_closure_status": "The off-diagonal sesquilinear closure is proved in this release, in section 4 below, for power-of-two cyclotomic fields of degree at least 2 over a free ambient module whose determinant is a positive rational independent of the place. The Hermitian lift, its integrality, the place signs, the trace bound, the width-boundary repair and the integral filtration that carries them through the descent are all stated and checked there, so a reader of this release can check the claim without leaving this tree. Two cases lie outside the scope of the proof given here: odd-conductor cyclotomic fields, where no unit squares to -1, and a non-free ambient module with nonzero Steinitz class. A row outside the proved scope is conditional on the extension, and the machine-readable contract this run publishes is what the consuming modules gate on rather than this prose.",
+  "scope": "The criterion above is general. The gap table that follows is the rank-two family L = Sym^m(X), where D = m + 1, and gives the exact size of the shortfall there as D (D - 1) (D - 2) (3 D + 1) / 6, vanishing exactly for D at most 2. That closed form is specific to the family; the criterion, not the closed form, is what settles other weights. On the family the two routes are independent and are checked to agree.",
+  "scope_warning": "Everything in this section is about a SINGLE squaring step. It does not establish, and must not be read as establishing, that any induction closes or fails to close overall. The worked example shows a module covered at one step whose own symmetric power, which the next step squares, is not covered.",
+  "shape_is_the_2_by_2_rectangle": "The three ranks are each taken at the weight (2, 2), a 2-by-2 rectangle. That is not the same as 'two columns' in general, and the obstruction pertains to this weight. This module does not establish where an induction is forced to handle this particular shape; that belongs to the sections that drive the induction.",
+  "statement": "For any irreducible Weyl module L of complex dimension D, the second symmetric power of the conjugate-invariant bi-shape space has real dimension D^2 (D^2 + 1) / 2, and that equals (dim Sym^2 L)^2 + (dim Lambda^2 L)^2 identically. The diagonal bi-shapes are indexed by the irreducible constituents of L tensor L, which refine that two-term decomposition, and refining strictly lowers the sum of squared dimensions. So the diagonal total never exceeds the target, and equals it exactly when Sym^2 L and Lambda^2 L are both irreducible. That is the criterion, and two evaluations of the Weyl dimension formula decide it.",
+  "threshold_is_exactly_D_at_most_2": [
+   1,
+   2
+  ],
+  "two_routes_agree_on_rank_two_family": true
+ },
+ "section_3_off_diagonal_gap_rank_two_family_only": [
+  {
+   "diagonal_bishape_total_by_closed_form": 1,
+   "diagonal_bishape_total_by_summation": 1,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": true,
+   "off_diagonal_gap_by_closed_form": 0,
+   "off_diagonal_gap_by_subtraction": 0,
+   "symmetric_power_of_bishape_space_dimension": 1,
+   "weyl_module_dimension_D": 1
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 10,
+   "diagonal_bishape_total_by_summation": 10,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": true,
+   "off_diagonal_gap_by_closed_form": 0,
+   "off_diagonal_gap_by_subtraction": 0,
+   "symmetric_power_of_bishape_space_dimension": 10,
+   "weyl_module_dimension_D": 2
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 35,
+   "diagonal_bishape_total_by_summation": 35,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 10,
+   "off_diagonal_gap_by_subtraction": 10,
+   "symmetric_power_of_bishape_space_dimension": 45,
+   "weyl_module_dimension_D": 3
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 84,
+   "diagonal_bishape_total_by_summation": 84,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 52,
+   "off_diagonal_gap_by_subtraction": 52,
+   "symmetric_power_of_bishape_space_dimension": 136,
+   "weyl_module_dimension_D": 4
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 165,
+   "diagonal_bishape_total_by_summation": 165,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 160,
+   "off_diagonal_gap_by_subtraction": 160,
+   "symmetric_power_of_bishape_space_dimension": 325,
+   "weyl_module_dimension_D": 5
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 286,
+   "diagonal_bishape_total_by_summation": 286,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 380,
+   "off_diagonal_gap_by_subtraction": 380,
+   "symmetric_power_of_bishape_space_dimension": 666,
+   "weyl_module_dimension_D": 6
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 455,
+   "diagonal_bishape_total_by_summation": 455,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 770,
+   "off_diagonal_gap_by_subtraction": 770,
+   "symmetric_power_of_bishape_space_dimension": 1225,
+   "weyl_module_dimension_D": 7
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 680,
+   "diagonal_bishape_total_by_summation": 680,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 1400,
+   "off_diagonal_gap_by_subtraction": 1400,
+   "symmetric_power_of_bishape_space_dimension": 2080,
+   "weyl_module_dimension_D": 8
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 969,
+   "diagonal_bishape_total_by_summation": 969,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 2352,
+   "off_diagonal_gap_by_subtraction": 2352,
+   "symmetric_power_of_bishape_space_dimension": 3321,
+   "weyl_module_dimension_D": 9
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 1330,
+   "diagonal_bishape_total_by_summation": 1330,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 3720,
+   "off_diagonal_gap_by_subtraction": 3720,
+   "symmetric_power_of_bishape_space_dimension": 5050,
+   "weyl_module_dimension_D": 10
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 1771,
+   "diagonal_bishape_total_by_summation": 1771,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 5610,
+   "off_diagonal_gap_by_subtraction": 5610,
+   "symmetric_power_of_bishape_space_dimension": 7381,
+   "weyl_module_dimension_D": 11
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 2300,
+   "diagonal_bishape_total_by_summation": 2300,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 8140,
+   "off_diagonal_gap_by_subtraction": 8140,
+   "symmetric_power_of_bishape_space_dimension": 10440,
+   "weyl_module_dimension_D": 12
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 2925,
+   "diagonal_bishape_total_by_summation": 2925,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 11440,
+   "off_diagonal_gap_by_subtraction": 11440,
+   "symmetric_power_of_bishape_space_dimension": 14365,
+   "weyl_module_dimension_D": 13
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 3654,
+   "diagonal_bishape_total_by_summation": 3654,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 15652,
+   "off_diagonal_gap_by_subtraction": 15652,
+   "symmetric_power_of_bishape_space_dimension": 19306,
+   "weyl_module_dimension_D": 14
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 4495,
+   "diagonal_bishape_total_by_summation": 4495,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 20930,
+   "off_diagonal_gap_by_subtraction": 20930,
+   "symmetric_power_of_bishape_space_dimension": 25425,
+   "weyl_module_dimension_D": 15
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 5456,
+   "diagonal_bishape_total_by_summation": 5456,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 27440,
+   "off_diagonal_gap_by_subtraction": 27440,
+   "symmetric_power_of_bishape_space_dimension": 32896,
+   "weyl_module_dimension_D": 16
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 6545,
+   "diagonal_bishape_total_by_summation": 6545,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 35360,
+   "off_diagonal_gap_by_subtraction": 35360,
+   "symmetric_power_of_bishape_space_dimension": 41905,
+   "weyl_module_dimension_D": 17
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 7770,
+   "diagonal_bishape_total_by_summation": 7770,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 44880,
+   "off_diagonal_gap_by_subtraction": 44880,
+   "symmetric_power_of_bishape_space_dimension": 52650,
+   "weyl_module_dimension_D": 18
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 9139,
+   "diagonal_bishape_total_by_summation": 9139,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 56202,
+   "off_diagonal_gap_by_subtraction": 56202,
+   "symmetric_power_of_bishape_space_dimension": 65341,
+   "weyl_module_dimension_D": 19
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 10660,
+   "diagonal_bishape_total_by_summation": 10660,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 69540,
+   "off_diagonal_gap_by_subtraction": 69540,
+   "symmetric_power_of_bishape_space_dimension": 80200,
+   "weyl_module_dimension_D": 20
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 12341,
+   "diagonal_bishape_total_by_summation": 12341,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 85120,
+   "off_diagonal_gap_by_subtraction": 85120,
+   "symmetric_power_of_bishape_space_dimension": 97461,
+   "weyl_module_dimension_D": 21
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 14190,
+   "diagonal_bishape_total_by_summation": 14190,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 103180,
+   "off_diagonal_gap_by_subtraction": 103180,
+   "symmetric_power_of_bishape_space_dimension": 117370,
+   "weyl_module_dimension_D": 22
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 16215,
+   "diagonal_bishape_total_by_summation": 16215,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 123970,
+   "off_diagonal_gap_by_subtraction": 123970,
+   "symmetric_power_of_bishape_space_dimension": 140185,
+   "weyl_module_dimension_D": 23
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 18424,
+   "diagonal_bishape_total_by_summation": 18424,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 147752,
+   "off_diagonal_gap_by_subtraction": 147752,
+   "symmetric_power_of_bishape_space_dimension": 166176,
+   "weyl_module_dimension_D": 24
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 20825,
+   "diagonal_bishape_total_by_summation": 20825,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 174800,
+   "off_diagonal_gap_by_subtraction": 174800,
+   "symmetric_power_of_bishape_space_dimension": 195625,
+   "weyl_module_dimension_D": 25
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 23426,
+   "diagonal_bishape_total_by_summation": 23426,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 205400,
+   "off_diagonal_gap_by_subtraction": 205400,
+   "symmetric_power_of_bishape_space_dimension": 228826,
+   "weyl_module_dimension_D": 26
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 26235,
+   "diagonal_bishape_total_by_summation": 26235,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 239850,
+   "off_diagonal_gap_by_subtraction": 239850,
+   "symmetric_power_of_bishape_space_dimension": 266085,
+   "weyl_module_dimension_D": 27
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 29260,
+   "diagonal_bishape_total_by_summation": 29260,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 278460,
+   "off_diagonal_gap_by_subtraction": 278460,
+   "symmetric_power_of_bishape_space_dimension": 307720,
+   "weyl_module_dimension_D": 28
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 32509,
+   "diagonal_bishape_total_by_summation": 32509,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 321552,
+   "off_diagonal_gap_by_subtraction": 321552,
+   "symmetric_power_of_bishape_space_dimension": 354061,
+   "weyl_module_dimension_D": 29
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 35990,
+   "diagonal_bishape_total_by_summation": 35990,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 369460,
+   "off_diagonal_gap_by_subtraction": 369460,
+   "symmetric_power_of_bishape_space_dimension": 405450,
+   "weyl_module_dimension_D": 30
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 39711,
+   "diagonal_bishape_total_by_summation": 39711,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 422530,
+   "off_diagonal_gap_by_subtraction": 422530,
+   "symmetric_power_of_bishape_space_dimension": 462241,
+   "weyl_module_dimension_D": 31
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 43680,
+   "diagonal_bishape_total_by_summation": 43680,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 481120,
+   "off_diagonal_gap_by_subtraction": 481120,
+   "symmetric_power_of_bishape_space_dimension": 524800,
+   "weyl_module_dimension_D": 32
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 47905,
+   "diagonal_bishape_total_by_summation": 47905,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 545600,
+   "off_diagonal_gap_by_subtraction": 545600,
+   "symmetric_power_of_bishape_space_dimension": 593505,
+   "weyl_module_dimension_D": 33
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 52394,
+   "diagonal_bishape_total_by_summation": 52394,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 616352,
+   "off_diagonal_gap_by_subtraction": 616352,
+   "symmetric_power_of_bishape_space_dimension": 668746,
+   "weyl_module_dimension_D": 34
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 57155,
+   "diagonal_bishape_total_by_summation": 57155,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 693770,
+   "off_diagonal_gap_by_subtraction": 693770,
+   "symmetric_power_of_bishape_space_dimension": 750925,
+   "weyl_module_dimension_D": 35
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 62196,
+   "diagonal_bishape_total_by_summation": 62196,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 778260,
+   "off_diagonal_gap_by_subtraction": 778260,
+   "symmetric_power_of_bishape_space_dimension": 840456,
+   "weyl_module_dimension_D": 36
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 67525,
+   "diagonal_bishape_total_by_summation": 67525,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 870240,
+   "off_diagonal_gap_by_subtraction": 870240,
+   "symmetric_power_of_bishape_space_dimension": 937765,
+   "weyl_module_dimension_D": 37
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 73150,
+   "diagonal_bishape_total_by_summation": 73150,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 970140,
+   "off_diagonal_gap_by_subtraction": 970140,
+   "symmetric_power_of_bishape_space_dimension": 1043290,
+   "weyl_module_dimension_D": 38
+  },
+  {
+   "diagonal_bishape_total_by_closed_form": 79079,
+   "diagonal_bishape_total_by_summation": 79079,
+   "diagonal_totals_agree": true,
+   "gap_formulas_agree": true,
+   "induction_closes_on_diagonal_bishapes_alone": false,
+   "off_diagonal_gap_by_closed_form": 1078402,
+   "off_diagonal_gap_by_subtraction": 1078402,
+   "symmetric_power_of_bishape_space_dimension": 1157481,
+   "weyl_module_dimension_D": 39
+  }
+ ],
+ "section_3_one_step_coverage_is_not_closure": {
+  "point": "The first row is covered and the second is not. Since the second row is the module the next squaring acts on, a positive verdict at one step does not propagate. Any reading of this section as establishing that an induction closes is wrong.",
+  "worked_example": [
+   {
+    "diagonal_blocks_cover_target_at_this_squaring": true,
+    "highest_weight": [
+     1,
+     0
+    ],
+    "step": "standard module X, the first squaring",
+    "weyl_module_dimension_D": 2
+   },
+   {
+    "diagonal_blocks_cover_target_at_this_squaring": false,
+    "highest_weight": [
+     2,
+     0
+    ],
+    "step": "Sym^2 X, what the second step squares",
+    "weyl_module_dimension_D": 3
+   },
+   {
+    "diagonal_blocks_cover_target_at_this_squaring": false,
+    "highest_weight": [
+     4,
+     0
+    ],
+    "step": "Sym^4 X, what a later step squares",
+    "weyl_module_dimension_D": 5
+   }
+  ]
+ },
+ "section_3_rank_five_cross_check": {
+  "do_not_subtract_against_the_rank_two_table": true,
+  "highest_weight": "(2, 2, 0, 0, 0) for the general linear group of rank 5",
+  "serves": "the rank-5 target at two columns, which ML-KEM-512 uses",
+  "symmetric_power_of_bishape_space_dimension": 3126250,
+  "weyl_module_dimension_D": 50,
+  "what_this_checks": "the Sym^2 side only, which depends on the dimension D alone. The diagonal total and hence the gap are NOT given here: those need Littlewood-Richardson coefficients for this weight, and the rank-two formula above does not apply to this module."
+ },
+ "section_3_same_dimension_negative_controls": [
+  {
+   "alternating_square_dimension": 10,
+   "alternating_square_imposes_no_condition": false,
+   "alternating_square_is_irreducible": false,
+   "alternating_square_is_zero": false,
+   "alternating_square_leading_constituent_dimension": 7,
+   "cartan_square_dimension": 9,
+   "diagonal_blocks_cover_target_at_this_squaring": false,
+   "highest_weight": [
+    4,
+    0
+   ],
+   "obstruction_established": true,
+   "scope": "one squaring step only; not a statement about the induction",
+   "symmetric_square_dimension": 15,
+   "symmetric_square_is_irreducible": false,
+   "target_dimension": 325,
+   "two_term_identity_holds": true,
+   "verdict": "obstructed at this squaring: at least one nonzero square is reducible, so the diagonal total is strictly below the target and any induction through this step must carry off-diagonal pairs",
+   "weyl_module_dimension_D": 5
+  },
+  {
+   "alternating_square_dimension": 10,
+   "alternating_square_imposes_no_condition": false,
+   "alternating_square_is_irreducible": true,
+   "alternating_square_is_zero": false,
+   "alternating_square_leading_constituent_dimension": 10,
+   "cartan_square_dimension": 15,
+   "diagonal_blocks_cover_target_at_this_squaring": true,
+   "highest_weight": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obstruction_established": false,
+   "scope": "one squaring step only; not a statement about the induction",
+   "symmetric_square_dimension": 15,
+   "symmetric_square_is_irreducible": true,
+   "target_dimension": 325,
+   "two_term_identity_holds": true,
+   "verdict": "covered at this squaring: every nonzero square is irreducible, so diagonal bi-shapes span the target HERE. This says nothing about the next step, which squares a different module.",
+   "weyl_module_dimension_D": 5
+  }
+ ],
+ "section_4_off_diagonal_cm_closure": {
+  "every_check_in_this_section_passes": true,
+  "proof_to_ledger_mapping": {
+   "201": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_201_h_iv at :2393 as half its natural logarithm inside the off-diagonal sesquilinear term, and c_201 at :2429 where it is checked against the snapped product); modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (c_201_h at :2142 and lead_const_2 at :2269) for the same two roles",
+   "3216": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_3216 at :2432) and modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (lead_const_4 at :2271), where the two-copy product is checked, and charged as a half logarithm (two_copy_half_log) at verify_rankl_section22_descent.py:2457 and verify_mldsa_and_msis.py:2193",
+   "802": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_802 at :2430) and modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (lead_const_3 at :2270), where the one-copy product is checked"
+  },
+  "section_4_1_cartan_split": [
+   {
+    "all_pass": true,
+    "both_cartan_parts_are_hermitian_over_O_N": true,
+    "cartan_split_recovers_twice_W": true,
+    "matrix_size": 2,
+    "n": 2,
+    "negative_control_diagonal_part_alone_is_insufficient": true
+   },
+   {
+    "all_pass": true,
+    "both_cartan_parts_are_hermitian_over_O_N": true,
+    "cartan_split_recovers_twice_W": true,
+    "matrix_size": 2,
+    "n": 4,
+    "negative_control_diagonal_part_alone_is_insufficient": true
+   },
+   {
+    "all_pass": true,
+    "both_cartan_parts_are_hermitian_over_O_N": true,
+    "cartan_split_recovers_twice_W": true,
+    "matrix_size": 2,
+    "n": 8,
+    "negative_control_diagonal_part_alone_is_insufficient": true
+   },
+   {
+    "all_pass": true,
+    "both_cartan_parts_are_hermitian_over_O_N": true,
+    "cartan_split_recovers_twice_W": true,
+    "matrix_size": 2,
+    "n": 16,
+    "negative_control_diagonal_part_alone_is_insufficient": true
+   }
+  ],
+  "section_4_1_cm_place_signs": [
+   {
+    "all_pass": true,
+    "exact_reason": "j_im^2 = -1 holds in R, so -w_l(j_im)^2 = 1 at every embedding simultaneously; the interval check above does not use that and agrees.",
+    "n": 2,
+    "number_of_cm_places_N": 1,
+    "places": [
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 0,
+      "product_encloses_plus_one": true
+     }
+    ],
+    "product_is_plus_one_at_every_place": true
+   },
+   {
+    "all_pass": true,
+    "exact_reason": "j_im^2 = -1 holds in R, so -w_l(j_im)^2 = 1 at every embedding simultaneously; the interval check above does not use that and agrees.",
+    "n": 4,
+    "number_of_cm_places_N": 2,
+    "places": [
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 0,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 1,
+      "product_encloses_plus_one": true
+     }
+    ],
+    "product_is_plus_one_at_every_place": true
+   },
+   {
+    "all_pass": true,
+    "exact_reason": "j_im^2 = -1 holds in R, so -w_l(j_im)^2 = 1 at every embedding simultaneously; the interval check above does not use that and agrees.",
+    "n": 8,
+    "number_of_cm_places_N": 4,
+    "places": [
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 0,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 1,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 2,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 3,
+      "product_encloses_plus_one": true
+     }
+    ],
+    "product_is_plus_one_at_every_place": true
+   },
+   {
+    "all_pass": true,
+    "exact_reason": "j_im^2 = -1 holds in R, so -w_l(j_im)^2 = 1 at every embedding simultaneously; the interval check above does not use that and agrees.",
+    "n": 16,
+    "number_of_cm_places_N": 8,
+    "places": [
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 0,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 1,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 2,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 3,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 4,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 5,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 6,
+      "product_encloses_plus_one": true
+     },
+     {
+      "alternating_sign_is_minus_one_to_the_l": true,
+      "place_index_l": 7,
+      "product_encloses_plus_one": true
+     }
+    ],
+    "product_is_plus_one_at_every_place": true
+   }
+  ],
+  "section_4_1_division_free_integral_lift": [
+   {
+    "all_pass": true,
+    "b_xi_is_O_N_valued": true,
+    "conj_j_im_is_minus_j_im": true,
+    "j_im_is_not_real": true,
+    "j_im_squared_is_minus_one": true,
+    "lift_equals_twice_F_without_division": true,
+    "n": 2,
+    "negative_control_wrong_unit_breaks_the_lift": true,
+    "opposite_convention_sign_flip_holds": true,
+    "relative_trace_is_2_b_xi_and_equals_trace_of_b_xi": true
+   },
+   {
+    "all_pass": true,
+    "b_xi_is_O_N_valued": true,
+    "conj_j_im_is_minus_j_im": true,
+    "j_im_is_not_real": true,
+    "j_im_squared_is_minus_one": true,
+    "lift_equals_twice_F_without_division": true,
+    "n": 4,
+    "negative_control_wrong_unit_breaks_the_lift": true,
+    "opposite_convention_sign_flip_holds": true,
+    "relative_trace_is_2_b_xi_and_equals_trace_of_b_xi": true
+   },
+   {
+    "all_pass": true,
+    "b_xi_is_O_N_valued": true,
+    "conj_j_im_is_minus_j_im": true,
+    "j_im_is_not_real": true,
+    "j_im_squared_is_minus_one": true,
+    "lift_equals_twice_F_without_division": true,
+    "n": 8,
+    "negative_control_wrong_unit_breaks_the_lift": true,
+    "opposite_convention_sign_flip_holds": true,
+    "relative_trace_is_2_b_xi_and_equals_trace_of_b_xi": true
+   },
+   {
+    "all_pass": true,
+    "b_xi_is_O_N_valued": true,
+    "conj_j_im_is_minus_j_im": true,
+    "j_im_is_not_real": true,
+    "j_im_squared_is_minus_one": true,
+    "lift_equals_twice_F_without_division": true,
+    "n": 16,
+    "negative_control_wrong_unit_breaks_the_lift": true,
+    "opposite_convention_sign_flip_holds": true,
+    "relative_trace_is_2_b_xi_and_equals_trace_of_b_xi": true
+   },
+   {
+    "all_pass": true,
+    "b_xi_is_O_N_valued": true,
+    "conj_j_im_is_minus_j_im": true,
+    "j_im_is_not_real": true,
+    "j_im_squared_is_minus_one": true,
+    "lift_equals_twice_F_without_division": true,
+    "n": 32,
+    "negative_control_wrong_unit_breaks_the_lift": true,
+    "opposite_convention_sign_flip_holds": true,
+    "relative_trace_is_2_b_xi_and_equals_trace_of_b_xi": true
+   }
+  ],
+  "section_4_2_two_copy_stage_margin": {
+   "all_pass": true,
+   "base_constant": 201,
+   "constant_relations_checked": {
+    "one_copy_below_four_times_base": true,
+    "two_copy_is_sixteen_times_base": true
+   },
+   "halving_identity_holds_on_every_pair": true,
+   "negative_control_dropping_off_diagonal_breaks_the_factor": true,
+   "one_copy_trace_constant": 802,
+   "rows": [
+    {
+     "G_positive_definite": true,
+     "halving_identity_holds": true,
+     "matrix_size": 2,
+     "real_trace": "5/44",
+     "real_trace_le_one": true,
+     "two_copy_trace": "5/88",
+     "two_copy_trace_le_one_half": true
+    },
+    {
+     "G_positive_definite": true,
+     "halving_identity_holds": true,
+     "matrix_size": 3,
+     "real_trace": "313/5560",
+     "real_trace_le_one": true,
+     "two_copy_trace": "313/11120",
+     "two_copy_trace_le_one_half": true
+    },
+    {
+     "G_positive_definite": true,
+     "halving_identity_holds": true,
+     "matrix_size": 2,
+     "real_trace": "1",
+     "real_trace_le_one": true,
+     "two_copy_trace": "1/2",
+     "two_copy_trace_le_one_half": true
+    }
+   ],
+   "scope_note": "What is proved here is the halving identity and the resulting trace bound of one half, in exact rational arithmetic. The numerical value of the base constant is an archimedean input taken from the cited manuscript estimate and is NOT re-derived in this release; only the relations between the three constants are checked here. Rows whose cost depends on the numerical value of the base constant, rather than on the closure itself, are tagged accordingly downstream.",
+   "two_copy_trace_bounded_by_one_half": true,
+   "two_copy_trace_constant": 3216
+  },
+  "section_4_3_exponent_identity": {
+   "all_pass": true,
+   "identity_holds_for_every_quadratic_with_leading_minus_two": true,
+   "negative_control_other_leading_coefficient_fails": true,
+   "only_property_of_t_bi_used": "that it is a quadratic in g with leading coefficient -2"
+  },
+  "section_4_3_width_boundary_repair": {
+   "all_pass": true,
+   "even_sum_ordered_pairs_excluding_empty": 1024,
+   "even_sum_unordered_pairs_excluding_empty": 534,
+   "g": 2,
+   "k": 5,
+   "m": 8,
+   "net_A_coefficient_at_most_minus_half_c": true,
+   "net_A_coefficient_at_most_minus_quarter_c": true,
+   "partitions_in_rectangle": 45,
+   "rectangle_rows_min_g_k_minus_g": 2,
+   "worst_case_net_over_c": "-1/2",
+   "worst_case_pair": {
+    "alpha": [],
+    "beta": [
+     2
+    ],
+    "c": 2,
+    "net_A_coefficient": "-1"
+   }
+  },
+  "section_4_4_factor_filtration": [
+   {
+    "all_pass": true,
+    "constituent_dimensions_sum_to_d_squared": true,
+    "every_step_map_is_onto_its_constituent": true,
+    "m": 1,
+    "steps": [
+     {
+      "j": 0,
+      "rank_of_step_map": 3,
+      "shape": [
+       2,
+       0
+      ],
+      "sign": 1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 3
+     },
+     {
+      "j": 1,
+      "rank_of_step_map": 1,
+      "shape": [
+       1,
+       1
+      ],
+      "sign": -1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 1
+     }
+    ]
+   },
+   {
+    "all_pass": true,
+    "constituent_dimensions_sum_to_d_squared": true,
+    "every_step_map_is_onto_its_constituent": true,
+    "m": 2,
+    "steps": [
+     {
+      "j": 0,
+      "rank_of_step_map": 5,
+      "shape": [
+       4,
+       0
+      ],
+      "sign": 1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 5
+     },
+     {
+      "j": 1,
+      "rank_of_step_map": 3,
+      "shape": [
+       3,
+       1
+      ],
+      "sign": -1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 3
+     },
+     {
+      "j": 2,
+      "rank_of_step_map": 1,
+      "shape": [
+       2,
+       2
+      ],
+      "sign": 1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 1
+     }
+    ]
+   },
+   {
+    "all_pass": true,
+    "constituent_dimensions_sum_to_d_squared": true,
+    "every_step_map_is_onto_its_constituent": true,
+    "m": 3,
+    "steps": [
+     {
+      "j": 0,
+      "rank_of_step_map": 7,
+      "shape": [
+       6,
+       0
+      ],
+      "sign": 1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 7
+     },
+     {
+      "j": 1,
+      "rank_of_step_map": 5,
+      "shape": [
+       5,
+       1
+      ],
+      "sign": -1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 5
+     },
+     {
+      "j": 2,
+      "rank_of_step_map": 3,
+      "shape": [
+       4,
+       2
+      ],
+      "sign": 1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 3
+     },
+     {
+      "j": 3,
+      "rank_of_step_map": 1,
+      "shape": [
+       3,
+       3
+      ],
+      "sign": -1,
+      "step_map_is_onto_its_constituent": true,
+      "target_dimension": 1
+     }
+    ]
+   }
+  ],
+  "section_4_4_prime_above_two_gap": [
+   {
+    "all_pass": true,
+    "ambient_Z_rank": 16,
+    "computed_index": 4,
+    "gap_element_is_real": true,
+    "gap_element_is_two_minus_theta_1": true,
+    "m": 1,
+    "n": 2,
+    "negative_control_unscaled_ambient_does_not": true,
+    "off_diagonal_times_off_diagonal_blocks": 1,
+    "predicted_index_four_to_the_blocks": 4,
+    "predicted_index_matches_computed": true,
+    "scaled_ambient_lies_in_Xi_image": true
+   },
+   {
+    "all_pass": true,
+    "ambient_Z_rank": 32,
+    "computed_index": 4,
+    "gap_element_is_real": true,
+    "gap_element_is_two_minus_theta_1": true,
+    "m": 1,
+    "n": 4,
+    "negative_control_unscaled_ambient_does_not": true,
+    "off_diagonal_times_off_diagonal_blocks": 1,
+    "predicted_index_four_to_the_blocks": 4,
+    "predicted_index_matches_computed": true,
+    "scaled_ambient_lies_in_Xi_image": true
+   },
+   {
+    "all_pass": true,
+    "ambient_Z_rank": 81,
+    "computed_index": 262144,
+    "gap_element_is_real": true,
+    "gap_element_is_two_minus_theta_1": true,
+    "m": 2,
+    "n": 2,
+    "negative_control_unscaled_ambient_does_not": true,
+    "off_diagonal_times_off_diagonal_blocks": 9,
+    "predicted_index_four_to_the_blocks": 262144,
+    "predicted_index_matches_computed": true,
+    "scaled_ambient_lies_in_Xi_image": true
+   },
+   {
+    "all_pass": true,
+    "ambient_Z_rank": 162,
+    "computed_index": 262144,
+    "gap_element_is_real": true,
+    "gap_element_is_two_minus_theta_1": true,
+    "m": 2,
+    "n": 4,
+    "negative_control_unscaled_ambient_does_not": true,
+    "off_diagonal_times_off_diagonal_blocks": 9,
+    "predicted_index_four_to_the_blocks": 262144,
+    "predicted_index_matches_computed": true,
+    "scaled_ambient_lies_in_Xi_image": true
+   }
+  ],
+  "section_4_4_pullback_index": [
+   {
+    "Z_rank_of_Lambda_0": 16,
+    "Z_rank_of_ambient": 16,
+    "all_pass": true,
+    "hermitian_Z_rank_of_H": 4,
+    "index_of_Xi_image_in_ambient": 4,
+    "m": 1,
+    "n": 2,
+    "ranks_agree_so_Xi_is_rationally_bijective": true,
+    "weyl_module_R_rank_d": 2
+   },
+   {
+    "Z_rank_of_Lambda_0": 32,
+    "Z_rank_of_ambient": 32,
+    "all_pass": true,
+    "hermitian_Z_rank_of_H": 8,
+    "index_of_Xi_image_in_ambient": 4,
+    "m": 1,
+    "n": 4,
+    "ranks_agree_so_Xi_is_rationally_bijective": true,
+    "weyl_module_R_rank_d": 2
+   },
+   {
+    "Z_rank_of_Lambda_0": 81,
+    "Z_rank_of_ambient": 81,
+    "all_pass": true,
+    "hermitian_Z_rank_of_H": 9,
+    "index_of_Xi_image_in_ambient": 262144,
+    "m": 2,
+    "n": 2,
+    "ranks_agree_so_Xi_is_rationally_bijective": true,
+    "weyl_module_R_rank_d": 3
+   },
+   {
+    "Z_rank_of_Lambda_0": 162,
+    "Z_rank_of_ambient": 162,
+    "all_pass": true,
+    "hermitian_Z_rank_of_H": 18,
+    "index_of_Xi_image_in_ambient": 262144,
+    "m": 2,
+    "n": 4,
+    "ranks_agree_so_Xi_is_rationally_bijective": true,
+    "weyl_module_R_rank_d": 3
+   }
+  ],
+  "section_4_4_step_sign_rule": [
+   {
+    "all_pass": true,
+    "m": 1,
+    "n": 2,
+    "pieces": [
+     {
+      "expected_sign": 1,
+      "piece": [
+       0,
+       0
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": -1,
+      "piece": [
+       0,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": 1,
+      "piece": [
+       1,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     }
+    ],
+    "sign_rule_holds": true,
+    "symmetrized_lift_doubles_on_even_pieces_and_vanishes_on_odd": true
+   },
+   {
+    "all_pass": true,
+    "m": 1,
+    "n": 4,
+    "pieces": [
+     {
+      "expected_sign": 1,
+      "piece": [
+       0,
+       0
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": -1,
+      "piece": [
+       0,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": 1,
+      "piece": [
+       1,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     }
+    ],
+    "sign_rule_holds": true,
+    "symmetrized_lift_doubles_on_even_pieces_and_vanishes_on_odd": true
+   },
+   {
+    "all_pass": true,
+    "m": 2,
+    "n": 2,
+    "pieces": [
+     {
+      "expected_sign": 1,
+      "piece": [
+       0,
+       0
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": -1,
+      "piece": [
+       0,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": 1,
+      "piece": [
+       1,
+       1
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": 1,
+      "piece": [
+       0,
+       2
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": -1,
+      "piece": [
+       1,
+       2
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     },
+     {
+      "expected_sign": 1,
+      "piece": [
+       2,
+       2
+      ],
+      "sign_rule_holds_on_every_basis_vector": true
+     }
+    ],
+    "sign_rule_holds": true,
+    "symmetrized_lift_doubles_on_even_pieces_and_vanishes_on_odd": true
+   }
+  ],
+  "section_4_4_sum_graded_order": [
+   {
+    "all_pass": true,
+    "dominating_pair_never_comes_first": true,
+    "empty_pair_comes_first": true,
+    "every_size_cutoff_is_a_final_segment": true,
+    "m": 1,
+    "pieces_in_order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "violations": []
+   },
+   {
+    "all_pass": true,
+    "dominating_pair_never_comes_first": true,
+    "empty_pair_comes_first": true,
+    "every_size_cutoff_is_a_final_segment": true,
+    "m": 2,
+    "pieces_in_order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "violations": []
+   },
+   {
+    "all_pass": true,
+    "dominating_pair_never_comes_first": true,
+    "empty_pair_comes_first": true,
+    "every_size_cutoff_is_a_final_segment": true,
+    "m": 3,
+    "pieces_in_order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "violations": []
+   },
+   {
+    "all_pass": true,
+    "dominating_pair_never_comes_first": true,
+    "empty_pair_comes_first": true,
+    "every_size_cutoff_is_a_final_segment": true,
+    "m": 4,
+    "pieces_in_order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "violations": []
+   }
+  ],
+  "section_4_4_symmetrized_lift": {
+   "all_pass": true,
+   "leading_factor_is_two_on_every_even_piece": true,
+   "m": 2,
+   "sign_rule_verified_on_the_step_maps": true,
+   "steps": [
+    {
+     "carries_symmetric_forms": true,
+     "leading_factor_of_the_symmetrized_lift": 2,
+     "matches_the_sign_rule": true,
+     "piece": [
+      0,
+      0
+     ],
+     "size_sum": 0
+    },
+    {
+     "carries_symmetric_forms": false,
+     "leading_factor_of_the_symmetrized_lift": 0,
+     "matches_the_sign_rule": true,
+     "piece": [
+      0,
+      1
+     ],
+     "size_sum": 1
+    },
+    {
+     "carries_symmetric_forms": true,
+     "leading_factor_of_the_symmetrized_lift": 2,
+     "matches_the_sign_rule": true,
+     "piece": [
+      1,
+      1
+     ],
+     "size_sum": 2
+    },
+    {
+     "carries_symmetric_forms": true,
+     "leading_factor_of_the_symmetrized_lift": 2,
+     "matches_the_sign_rule": true,
+     "piece": [
+      0,
+      2
+     ],
+     "size_sum": 2
+    },
+    {
+     "carries_symmetric_forms": false,
+     "leading_factor_of_the_symmetrized_lift": 0,
+     "matches_the_sign_rule": true,
+     "piece": [
+      1,
+      2
+     ],
+     "size_sum": 3
+    },
+    {
+     "carries_symmetric_forms": true,
+     "leading_factor_of_the_symmetrized_lift": 2,
+     "matches_the_sign_rule": true,
+     "piece": [
+      2,
+      2
+     ],
+     "size_sum": 4
+    }
+   ],
+   "swap_invariance_reason": "sigma squared is the identity, so composing with (1 + sigma) gives a swap-invariant form whatever the splitting is."
+  },
+  "section_4_4_wrong_order_negative_control": {
+   "all_pass": true,
+   "point": "The entry is one quarter, so the step map is not integral on the lattice when a dominating pair is taken first. The sum-graded order of Lemma M03.4 is what rules this out.",
+   "step_map_coefficient_on_the_later_shape": "-1/2",
+   "value_is_not_integral": true,
+   "value_of_the_step_map_on_the_later_basis_vector": "1/4"
+  },
+  "section_4_5_majorization_constants": {
+   "all_pass": true,
+   "leading_constants": {
+    "all_pass": true,
+    "base_relations": {
+     "one_copy_is_four_times_base_less_two": true,
+     "two_copy_is_sixteen_times_base": true,
+     "two_hundred_is_two_times_twentyfive_quarters_times_sixteen": true
+    },
+    "chosen_for_a_relation_rather_than_tightness": "3216 is 16 times the base constant 201, which is why it is 3216 and not 3210: it is chosen so the two-copy constant is a fixed multiple of the base, and it exceeds its snapped product with room to spare. 201 and 802 are the tightest integer ceilings of their products.",
+    "downstream_two_copy_comparison": {
+     "all_pass": true,
+     "charged_term": {
+      "charged_at": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (two_copy_half_log at :2457) and modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (two_copy_half_log at :2193)",
+      "charged_expression": "half the logarithm of the cubed product",
+      "increase_equals_half_log_of_the_snapping_factor": true,
+      "increase_over_squared_expression_in_nats_upper": 0.000488043
+     },
+     "integer_bound": {
+      "cubed_product": "26922265625/8388608",
+      "integer": 3216,
+      "integer_clears_the_cubed_product": true,
+      "integer_clears_the_squared_product": true,
+      "squared_product": "26265625/8192",
+      "verdict": "the integer clears both forms, so no published number moves on this account"
+     }
+    },
+    "every_integer_exceeds_its_snapped_product": true,
+    "rounding_hypothesis": "NOTE.md section 4.5 proves the uniform sampler bound for the stated majorized input and normalized-trace sampling metric. The consumer must exact-test and account for each rounding. The exact checks here establish the constant arithmetic.",
+    "rows": [
+     {
+      "also_exceeds_the_squared_form": true,
+      "base_product": 200,
+      "consumed_at": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_201_h_iv at :2393 as half its natural logarithm inside the off-diagonal sesquilinear term, and c_201 at :2429 where it is checked against the snapped product); modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (c_201_h at :2142 and lead_const_2 at :2269) for the same two roles",
+      "integer": 201,
+      "integer_exceeds_snapped_value": true,
+      "is_the_tightest_integer_ceiling": true,
+      "snapped_value": "26265625/131072",
+      "snapping_exponent_this_derivation_needs": 2
+     },
+     {
+      "also_exceeds_the_squared_form": true,
+      "base_product": 800,
+      "consumed_at": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_802 at :2430) and modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (lead_const_3 at :2270), where the one-copy product is checked",
+      "integer": 802,
+      "integer_exceeds_snapped_value": true,
+      "is_the_tightest_integer_ceiling": true,
+      "snapped_value": "26265625/32768",
+      "snapping_exponent_this_derivation_needs": 2
+     },
+     {
+      "also_exceeds_the_squared_form": true,
+      "base_product": 3200,
+      "consumed_at": "modules/04_rankl_section22_descent/verify_rankl_section22_descent.py (c_3216 at :2432) and modules/06_mldsa_and_msis/verify_mldsa_and_msis.py (lead_const_4 at :2271), where the two-copy product is checked, and charged as a half logarithm (two_copy_half_log) at verify_rankl_section22_descent.py:2457 and verify_mldsa_and_msis.py:2193",
+      "integer": 3216,
+      "integer_exceeds_snapped_value": true,
+      "is_the_tightest_integer_ceiling": false,
+      "snapped_value": "26922265625/8388608",
+      "snapping_exponent_this_derivation_needs": 3
+     }
+    ],
+    "tight_ceilings": [
+     201,
+     802
+    ]
+   },
+   "off_diagonal_trace": {
+    "O_N_rank_of_the_off_diagonal_space": 30,
+    "all_pass": true,
+    "control_exceeds_one": true,
+    "metric_scale": "9625/4",
+    "negative_control_without_the_rank_factor": "30",
+    "top_of_the_window": "1925/24",
+    "trace_against_the_metric": "1",
+    "trace_is_exactly_one": true
+   },
+   "sampler_rounding_window": {
+    "all_pass": true,
+    "negative_control_fails_at_three_tau": true,
+    "rows": [
+     {
+      "error_fits_the_three_halves_to_five_halves_window": true,
+      "scale_multiple_of_tau": 4
+     },
+     {
+      "error_fits_the_three_halves_to_five_halves_window": false,
+      "scale_multiple_of_tau": 3
+     }
+    ],
+    "snapping_factor": "1025/1024",
+    "tau": "3/2",
+    "window_holds_at_four_tau": true
+   }
+  },
+  "section_4_6_stage_two_transport": {
+   "all_pass": true,
+   "bilinear_extension_identity": {
+    "all_pass": true,
+    "holds_at_an_orthogonal_pair": true,
+    "identity_holds_on_every_independent_pair": true,
+    "negative_control_conjugating_extension_breaks_it": true,
+    "pairs": [
+     {
+      "bilinear_identity_holds": true,
+      "conjugating_extension_would_differ": true,
+      "inner_product": [
+       "4/5",
+       "-3/5"
+      ],
+      "inner_product_is_purely_imaginary": false,
+      "inner_product_is_real": false,
+      "vectors_are_orthogonal": false
+     },
+     {
+      "bilinear_identity_holds": true,
+      "conjugating_extension_would_differ": false,
+      "inner_product": [
+       "0",
+       "1"
+      ],
+      "inner_product_is_purely_imaginary": true,
+      "inner_product_is_real": false,
+      "vectors_are_orthogonal": false
+     },
+     {
+      "bilinear_identity_holds": true,
+      "conjugating_extension_would_differ": false,
+      "inner_product": [
+       "0",
+       "0"
+      ],
+      "inner_product_is_purely_imaginary": false,
+      "inner_product_is_real": true,
+      "vectors_are_orthogonal": true
+     },
+     {
+      "bilinear_identity_holds": true,
+      "conjugating_extension_would_differ": true,
+      "inner_product": [
+       "9/28",
+       "-331/840"
+      ],
+      "inner_product_is_purely_imaginary": false,
+      "inner_product_is_real": false,
+      "vectors_are_orthogonal": false
+     }
+    ],
+    "pairs_where_the_extensions_agree": 2,
+    "pairs_where_the_extensions_separate": 2,
+    "where_the_two_extensions_agree": "The conjugating extension sees the fourth power of the MODULUS where the bilinear one sees the fourth power of the inner product. Those agree exactly when the fourth power is real and nonnegative, that is when the inner product is real or purely imaginary, and the zero case is one of them. So the separation is NOT 'every non-real inner product': a purely imaginary one is included above and the two extensions agree on it. What the control establishes is that the two extensions are different maps, which is why Section 17's bilinear choice has to be read as stated rather than assumed to be the sesquilinear one."
+   },
+   "extended_group": {
+    "all_pass": true,
+    "complexified_dimension": 30,
+    "diagonal_case_needs_no_extension": "For equal shapes the complexified space is a single summand of the product group, so the irreducibility hypothesis holds without the swap. The extension is used exactly on the off-diagonal pieces, which is where it is introduced.",
+    "dim_alpha": 3,
+    "dim_beta": 5,
+    "extended_group_acts_irreducibly": true,
+    "product_group_invariant_subspaces": [
+     "zero",
+     "first_summand",
+     "second_summand",
+     "whole"
+    ],
+    "shapes_differ": true,
+    "subspaces_stable_under_the_swap": [
+     "zero",
+     "whole"
+    ],
+    "summand_dimension": 15
+   },
+   "flag_characterization_exterior_square": {
+    "all_pass": true,
+    "dependent_two_term_expression_value": "0",
+    "dependent_two_term_expression_vanishes": true,
+    "dimension": 3,
+    "every_rank_one_antisymmetric_component_vanishes": true,
+    "every_rank_two_antisymmetric_component_is_nonzero": true,
+    "rank_one_cases": [
+     {
+      "antisymmetric_value": "0",
+      "support_size": 1,
+      "vanishes": true
+     },
+     {
+      "antisymmetric_value": "0",
+      "support_size": 1,
+      "vanishes": true
+     },
+     {
+      "antisymmetric_value": "0",
+      "support_size": 1,
+      "vanishes": true
+     }
+    ],
+    "rank_two_cases": [
+     {
+      "antisymmetric_value": "6",
+      "is_nonzero": true,
+      "support": [
+       0,
+       1
+      ]
+     },
+     {
+      "antisymmetric_value": "6",
+      "is_nonzero": true,
+      "support": [
+       0,
+       2
+      ]
+     },
+     {
+      "antisymmetric_value": "6",
+      "is_nonzero": true,
+      "support": [
+       1,
+       2
+      ]
+     }
+    ],
+    "statement": "Vanishing of every even-size non-Cartan component forces the Hermitian tensor to have rank one. Diagonalizing the tensor and using linear independence of the symmetrized products makes every wedge of the support vanish, which on an independent support is impossible, so the support is a single vector."
+   },
+   "flag_characterization_plucker_step": {
+    "all_pass": true,
+    "counterexample": {
+     "generator": [
+      0,
+      1,
+      0
+     ],
+     "hermitian_rank": 1,
+     "invariant": 1,
+     "is_a_flag_vector": false,
+     "reading": "the non-square e_1 e_2",
+     "why_it_matters": "Its Hermitian rank is one, so the exterior-square step alone admits it. Its invariant does not vanish, so it is not a flag vector and the vanishing of the quadratic form cannot be applied to it. The rank-one conclusion is therefore not sufficient on its own, and the Plucker step is what rules this generator out."
+    },
+    "implication": "These binary-quadratic fixtures illustrate the general proof in NOTE.md section 4.6. Once the Hermitian rank is one, the nonzero conjugate factor lets us project the generator square to the quotient by the Cartan component. The projection vanishes, so Theorem 21.2(c) gives the flag conclusion.",
+    "invariance_under_unimodular_substitution": [
+     {
+      "determinant": 1,
+      "invariant_is_preserved": true,
+      "matrix": [
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "determinant": 1,
+      "invariant_is_preserved": true,
+      "matrix": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "determinant": 1,
+      "invariant_is_preserved": true,
+      "matrix": [
+       [
+        0,
+        -1
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     },
+     {
+      "determinant": 1,
+      "invariant_is_preserved": true,
+      "matrix": [
+       [
+        2,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "determinant": 1,
+      "invariant_is_preserved": true,
+      "matrix": [
+       [
+        1,
+        -2
+       ],
+       [
+        -1,
+        3
+       ]
+      ]
+     }
+    ],
+    "invariant": "x1^2 - 4 x0 x2, the discriminant",
+    "invariant_is_an_invariant": true,
+    "model": "V = Sym^2 of the standard rank-two module; Sym^2(V) has dimension 6, and the discriminant cuts out the five-dimensional Cartan component Sym^4",
+    "no_non_square_satisfies_the_plucker_equation": true,
+    "non_squares": [
+     {
+      "coefficients": [
+       0,
+       1,
+       0
+      ],
+      "hermitian_rank_of_the_tensor_it_generates": 1,
+      "invariant": 1,
+      "invariant_vanishes": false
+     },
+     {
+      "coefficients": [
+       1,
+       0,
+       1
+      ],
+      "hermitian_rank_of_the_tensor_it_generates": 1,
+      "invariant": -4,
+      "invariant_vanishes": false
+     },
+     {
+      "coefficients": [
+       1,
+       1,
+       1
+      ],
+      "hermitian_rank_of_the_tensor_it_generates": 1,
+      "invariant": -3,
+      "invariant_vanishes": false
+     }
+    ],
+    "squares": [
+     {
+      "coefficients": [
+       1,
+       0,
+       0
+      ],
+      "invariant": 0,
+      "invariant_vanishes": true,
+      "root": [
+       1,
+       0
+      ]
+     },
+     {
+      "coefficients": [
+       0,
+       0,
+       1
+      ],
+      "invariant": 0,
+      "invariant_vanishes": true,
+      "root": [
+       0,
+       1
+      ]
+     },
+     {
+      "coefficients": [
+       1,
+       2,
+       1
+      ],
+      "invariant": 0,
+      "invariant_vanishes": true,
+      "root": [
+       1,
+       1
+      ]
+     },
+     {
+      "coefficients": [
+       4,
+       4,
+       1
+      ],
+      "invariant": 0,
+      "invariant_vanishes": true,
+      "root": [
+       2,
+       1
+      ]
+     },
+     {
+      "coefficients": [
+       1,
+       -6,
+       9
+      ],
+      "invariant": 0,
+      "invariant_vanishes": true,
+      "root": [
+       1,
+       -3
+      ]
+     }
+    ],
+    "squares_all_satisfy_the_plucker_equation": true
+   },
+   "tau_real_flags": {
+    "all_pass": true,
+    "character_has_modulus_one_at_every_tau_fixed_flag": true,
+    "character_vanishes_at_some_other_flag": true,
+    "dimension": 3,
+    "other_flags_checked": 12,
+    "tau_fixed_flags_checked": 6,
+    "why_that_is_consistent": "The three-quarters bound is invoked only at the tau-fixed flags, where the modulus is one. A vanishing character at an independent pair is not a counterexample to it, because the bound is never applied there."
+   }
+  },
+  "statement": "For every power-of-two cyclotomic field K of degree n = 2^r at least 2, with ring of integers R = Z[zeta_2n] and totally real subring O_N of degree N = n / 2, the off-diagonal conjugate-invariant sesquilinear pairs admit an integral R-Hermitian lift. The unit j_im = zeta_2n^(n/2) satisfies j_im^2 = -1 and conj(j_im) = -j_im, and for every O_N-linear functional the two-term expression b(z, w) - j_im b(z, j_im w) equals twice the sesquilinear form and lies in R with no division. Under the two-copy Cartan split A(W) + j_im B(W) = 2 W the unit enters twice, so the product of its two place values is +1 at every CM place at once, and the resulting Hermitian pair carries the factors 8 and 4 whose ratio gives the trace bound of one half. The rectangular split that feeds the descent is repaired at the width boundary by applying the width-reduction identity before the Hermitian symmetric square, which keeps every shape inside the admissible family at a net exponent cost of at most minus one half times the width. The integral filtration that carries all of this through the descent is graded by the sum of the two shape sizes; that order defers every dominating pair, which is what makes each step map integral on its own piece, and the symmetrized lift doubles the step map on exactly the pieces that carry symmetric forms.",
+  "what_is_not_re_derived_here": "The proof in NOTE.md section 4.5 gives the majorization constants and the uniform sampler bound for its stated inputs. The cost of testing and retrying each rounding belongs to the consuming ledger. The indices of the step images in section 4.4 depend on the integral normalization chosen for the step maps, which here is the division-free transvectant rather than the orbit-sum normalization, so those integers are reproducible but not comparable across normalizations; nothing consumes them.",
+  "why_the_pullback_is_saturated": "Each piece of the pullback filtration is the set of elements of Lambda_0 killed by every later step map. A step map is O_N-linear with target a torsion-free O_N-module, so its kernel is saturated: if a nonzero multiple of an element is killed then so is the element. O_N is the ring of integers of a totally real field, hence a Dedekind domain, so a torsion-free quotient of a finitely generated module is projective and the surjection onto it splits O_N-linearly. That is why the projections the symmetrized lift uses exist and are computable, and it is a proof rather than a computation: no class-number assumption enters, and the explicit small-rank data below is a check on it, not its support."
+ }
+}

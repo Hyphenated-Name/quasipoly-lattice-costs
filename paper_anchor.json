@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "authors": "Anthropic",
+  "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+  "date": "November 2026",
+  "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+  "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "pdf_sha256": "7b71950d47bea41760b3e32908c7f90f470074d2d8e289c5daec01c139559b22",
+  "pages": 283,
+  "log_convention": {
+    "repository_base2": {
+      "prose_latex": "\\log_2",
+      "identifier_prefix": "log2_"
+    },
+    "repository_natural": {
+      "prose_latex": "\\ln",
+      "identifier_prefix": "ln_"
+    },
+    "manuscript_base2_latex": "\\log",
+    "manuscript_natural_latex": "\\ln",
+    "note": "Throughout this repository, log_2 (log2_* in code/JSON) denotes the base-2 logarithm and ln (ln_* in code/JSON) denotes the natural logarithm; by contrast, the November 2026 manuscript (commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b) writes unsubscripted log for log_2 and ln for the natural logarithm."
+  }
+}

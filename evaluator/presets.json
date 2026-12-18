@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.0",
+  "paper_anchor": "../paper_anchor.json",
+  "canonical_citation": {
+    "authors": "Anthropic",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+    "date": "November 2026",
+    "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "pdf_sha256": "7b71950d47bea41760b3e32908c7f90f470074d2d8e289c5daec01c139559b22",
+    "pages": 283
+  },
+  "aliases": {
+    "ml-dsa-44": "ml-dsa-44-uncompressed",
+    "ml-dsa-65": "ml-dsa-65-uncompressed",
+    "ml-dsa-87": "ml-dsa-87-uncompressed",
+    "barnes-wall-lip": "barnes-wall-lip-4096",
+    "cm-bishape-n256-k3": "part3-subroutine-n256-k3",
+    "cm-bishape-n256-k5": "part3-subroutine-n256-k5",
+    "cm-bishape-n256-k7": "part3-subroutine-n256-k7",
+    "cm-bishape-n256-k9": "part3-subroutine-n256-k9",
+    "ntru-cyclotomic-512-weak-key": "ntru-cyclotomic-512-subminkowski"
+  },
+  "presets": [
+    {
+      "preset_id": "unit-svp-1024",
+      "problem_family": "unit_svp",
+      "label": "Unit-SVP on Rank-1024 Almost-Even Integral Lattice (k = 1)",
+      "input_model": "Integral Gram matrix G(L) of rank n = 1024, bit-length beta_in <= 2 n^2, rk_{F_2}(G(L) mod 2) = 1",
+      "parameters": {
+        "n": 1024,
+        "k_mod2_rank": 1,
+        "beta_in_bits": 2097152
+      }
+    },
+    {
+      "preset_id": "unit-svp-1024-odd",
+      "problem_family": "unit_svp",
+      "label": "Unit-SVP on Rank-1024 General Odd Integral Lattice (k = 1024)",
+      "input_model": "Integral Gram matrix G(L) of rank n = 1024, bit-length beta_in <= 2 n^2, rk_{F_2}(G(L) mod 2) = 1024",
+      "parameters": {
+        "n": 1024,
+        "k_mod2_rank": 1024,
+        "beta_in_bits": 2097152
+      }
+    },
+    {
+      "preset_id": "unit-svp-8192",
+      "problem_family": "unit_svp",
+      "label": "Unit-SVP on Rank-8192 Almost-Even Integral Lattice (k = 1)",
+      "input_model": "Integral Gram matrix G(L) of rank n = 8192, bit-length beta_in <= 2 n^2, rk_{F_2}(G(L) mod 2) = 1",
+      "parameters": {
+        "n": 8192,
+        "k_mod2_rank": 1,
+        "beta_in_bits": 134217728
+      }
+    },
+    {
+      "preset_id": "unit-svp-8192-odd",
+      "problem_family": "unit_svp",
+      "label": "Unit-SVP on Rank-8192 General Odd Integral Lattice (k = 8192)",
+      "input_model": "Integral Gram matrix G(L) of rank n = 8192, bit-length beta_in <= 2 n^2, rk_{F_2}(G(L) mod 2) = 8192",
+      "parameters": {
+        "n": 8192,
+        "k_mod2_rank": 8192,
+        "beta_in_bits": 134217728
+      }
+    },
+    {
+      "preset_id": "dual-dgs-1024",
+      "problem_family": "dual_dgs",
+      "label": "Dual Discrete Gaussian Sampling on Rank-1024 Integral Lattice",
+      "input_model": "Integral Gram matrix G(L) of rank n = 1024, bit-length beta_in <= 2 n^2, TV error eps = 1/4, unique-decoding width tau = 1/2 on 2b",
+      "parameters": {
+        "n": 1024,
+        "eps_tv": 0.25,
+        "width_regime": "unique_decoding",
+        "beta_in_bits": 2097152
+      }
+    },
+    {
+      "preset_id": "ideal-svp-256",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_512) (n = 256)",
+      "input_model": "Fractional ideal I in K = Q(zeta_512) of degree n = 256 (k = 1, d_c = 2, rd_K = 256), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 256,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 256.0
+      }
+    },
+    {
+      "preset_id": "ideal-svp-512",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_1024) (n = 512)",
+      "input_model": "Fractional ideal I in K = Q(zeta_1024) of degree n = 512 (k = 1, d_c = 2, rd_K = 512), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 512,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 512.0
+      }
+    },
+    {
+      "preset_id": "ideal-svp-1024",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_2048) (n = 1024)",
+      "input_model": "Fractional ideal I in K = Q(zeta_2048) of degree n = 1024 (k = 1, d_c = 2, rd_K = 1024), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 1024,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 1024.0
+      }
+    },
+    {
+      "preset_id": "ideal-svp-2048",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_4096) (n = 2048)",
+      "input_model": "Fractional ideal I in K = Q(zeta_4096) of degree n = 2048 (k = 1, d_c = 2, rd_K = 2048), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 2048,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 2048.0
+      }
+    },
+    {
+      "preset_id": "ideal-svp-4096",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_8192) (n = 4096)",
+      "input_model": "Fractional ideal I in K = Q(zeta_8192) of degree n = 4096 (k = 1, d_c = 2, rd_K = 4096), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 4096,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 4096.0
+      }
+    },
+    {
+      "preset_id": "ideal-svp-8192",
+      "problem_family": "ideal_svp",
+      "label": "Tensor-Free Ideal-SVP over Cyclotomic Field Q(zeta_16384) (n = 8192)",
+      "input_model": "Fractional ideal I in K = Q(zeta_16384) of degree n = 8192 (k = 1, d_c = 2, rd_K = 8192), bit-length beta_in = 2 n^2",
+      "parameters": {
+        "n": 8192,
+        "field_type": "cyclotomic_power_of_two",
+        "k_conj": 1,
+        "d_c": 2,
+        "rd_K": 8192.0
+      }
+    },
+    {
+      "preset_id": "z-lip-3000",
+      "problem_family": "z_lip",
+      "label": "Search Z-LIP (Lattice Isomorphism to Z^3000, n = 3000)",
+      "input_model": "Integral Gram matrix G(L) isometric to Z^3000 (rank n = 3000, k = 3000 odd, bit-length beta_in <= 2 n^2)",
+      "parameters": {
+        "n": 3000,
+        "beta_in_bits": 18000000
+      }
+    },
+    {
+      "preset_id": "barnes-wall-lip-4096",
+      "problem_family": "barnes_wall_lip",
+      "label": "Barnes-Wall Lattice Isomorphism Problem (BW_4096, m = 4096)",
+      "input_model": "Gram matrix of lattice isometric to Barnes-Wall lattice BW_4096 of rank m = 4096 (2-modular / generalized-integral tower)",
+      "parameters": {
+        "m": 4096,
+        "j0_level": 2
+      }
+    },
+    {
+      "preset_id": "part3-subroutine-n256-k3",
+      "problem_family": "part3_subroutine",
+      "provider_module": "modules/03_cm_bishape_part3",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Part 3 SquareRoot Subroutine Benchmark (n = 256, CM Rank k = 3 / Real Rank delta = 6)",
+      "input_model": "Isolated Part 3 Section 22 SquareRoot + Part 5 collimation subroutine on free module X of rank k = 3 over R = Z[x]/(x^256 + 1) (real O_128 rank delta = 6)",
+      "parameters": {
+        "n": 256,
+        "k_star": 3,
+        "delta_real": 6
+      }
+    },
+    {
+      "preset_id": "part3-subroutine-n256-k5",
+      "problem_family": "part3_subroutine",
+      "provider_module": "modules/03_cm_bishape_part3",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Part 3 SquareRoot Subroutine Benchmark (n = 256, CM Rank k = 5 / Real Rank delta = 10)",
+      "input_model": "Isolated Part 3 Section 22 SquareRoot + Part 5 collimation subroutine on free module X of rank k = 5 over R = Z[x]/(x^256 + 1) (real O_128 rank delta = 10)",
+      "parameters": {
+        "n": 256,
+        "k_star": 5,
+        "delta_real": 10
+      }
+    },
+    {
+      "preset_id": "part3-subroutine-n256-k7",
+      "problem_family": "part3_subroutine",
+      "provider_module": "modules/03_cm_bishape_part3",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Part 3 SquareRoot Subroutine Benchmark (n = 256, CM Rank k = 7 / Real Rank delta = 14)",
+      "input_model": "Isolated Part 3 Section 22 SquareRoot + Part 5 collimation subroutine on free module X of rank k = 7 over R = Z[x]/(x^256 + 1) (real O_128 rank delta = 14)",
+      "parameters": {
+        "n": 256,
+        "k_star": 7,
+        "delta_real": 14
+      }
+    },
+    {
+      "preset_id": "part3-subroutine-n256-k9",
+      "problem_family": "part3_subroutine",
+      "provider_module": "modules/03_cm_bishape_part3",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Part 3 SquareRoot Subroutine Benchmark (n = 256, CM Rank k = 9 / Real Rank delta = 18)",
+      "input_model": "Isolated Part 3 Section 22 SquareRoot + Part 5 collimation subroutine on free module X of rank k = 9 over R = Z[x]/(x^256 + 1) (real O_128 rank delta = 18)",
+      "parameters": {
+        "n": 256,
+        "k_star": 9,
+        "delta_real": 18
+      }
+    },
+    {
+      "preset_id": "ml-kem-512",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-KEM-512 Key Recovery (FIPS 203, n = 256, k_LWE = 2, q = 3329)",
+      "input_model": "Module-LWE public key (A, u = A s + e mod q) over R = Z[x]/(x^256 + 1), q = 3329, k_LWE = 2, CBD_3 secret and error",
+      "parameters": {
+        "scheme": "ml-kem-512",
+        "n": 256,
+        "k_lwe": 2,
+        "m_samples": 2,
+        "q": 3329,
+        "eta_cbd": 3,
+        "kannan_rank_R": 5
+      }
+    },
+    {
+      "preset_id": "ml-kem-768",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-KEM-768 Key Recovery (FIPS 203, n = 256, k_LWE = 3, q = 3329)",
+      "input_model": "Module-LWE public key (A, u = A s + e mod q) over R = Z[x]/(x^256 + 1), q = 3329, k_LWE = 3, CBD_2 secret and error",
+      "parameters": {
+        "scheme": "ml-kem-768",
+        "n": 256,
+        "k_lwe": 3,
+        "m_samples": 3,
+        "q": 3329,
+        "eta_cbd": 2,
+        "kannan_rank_R": 7
+      }
+    },
+    {
+      "preset_id": "ml-kem-1024",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-KEM-1024 Key Recovery (FIPS 203, n = 256, k_LWE = 4, q = 3329)",
+      "input_model": "Module-LWE public key (A, u = A s + e mod q) over R = Z[x]/(x^256 + 1), q = 3329, k_LWE = 4, CBD_2 secret and error",
+      "parameters": {
+        "scheme": "ml-kem-1024",
+        "n": 256,
+        "k_lwe": 4,
+        "m_samples": 4,
+        "q": 3329,
+        "eta_cbd": 2,
+        "kannan_rank_R": 9
+      }
+    },
+    {
+      "preset_id": "ml-dsa-44-uncompressed",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-44 Key Recovery (uncompressed t supplied, n = 256, (k, l) = (4, 4), q = 8380417)",
+      "input_model": "Dilithium-reduction Module-LWE key-recovery input (A, t) with uncompressed t supplied (full t = A s_1 + s_2 mod q over R = Z[x]/(x^256 + 1), q = 8380417, ||s_1||_inf, ||s_2||_inf <= 2; see notes for FIPS 204 Algorithm 22 Power2Round rounded t_1)",
+      "parameters": {
+        "scheme": "ml-dsa-44",
+        "n": 256,
+        "k_rows": 4,
+        "l_cols": 4,
+        "q": 8380417,
+        "eta_inf": 2,
+        "public_key_encoding": "uncompressed_t",
+        "active_rank_R": 7
+      }
+    },
+    {
+      "preset_id": "ml-dsa-65-uncompressed",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-65 Key Recovery (uncompressed t supplied, n = 256, (k, l) = (6, 5), q = 8380417)",
+      "input_model": "Dilithium-reduction Module-LWE key-recovery input (A, t) with uncompressed t supplied (full t = A s_1 + s_2 mod q over R = Z[x]/(x^256 + 1), q = 8380417, ||s_1||_inf, ||s_2||_inf <= 4; see notes for FIPS 204 Algorithm 22 Power2Round rounded t_1)",
+      "parameters": {
+        "scheme": "ml-dsa-65",
+        "n": 256,
+        "k_rows": 6,
+        "l_cols": 5,
+        "q": 8380417,
+        "eta_inf": 4,
+        "public_key_encoding": "uncompressed_t",
+        "active_rank_R": 9
+      }
+    },
+    {
+      "preset_id": "ml-dsa-87-uncompressed",
+      "problem_family": "module_lwe",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-87 Key Recovery (uncompressed t supplied, n = 256, (k, l) = (8, 7), q = 8380417)",
+      "input_model": "Dilithium-reduction Module-LWE key-recovery input (A, t) with uncompressed t supplied (full t = A s_1 + s_2 mod q over R = Z[x]/(x^256 + 1), q = 8380417, ||s_1||_inf, ||s_2||_inf <= 2; see notes for FIPS 204 Algorithm 22 Power2Round rounded t_1)",
+      "parameters": {
+        "scheme": "ml-dsa-87",
+        "n": 256,
+        "k_rows": 8,
+        "l_cols": 7,
+        "q": 8380417,
+        "eta_inf": 2,
+        "public_key_encoding": "uncompressed_t",
+        "active_rank_R": 12
+      }
+    },
+    {
+      "preset_id": "ml-dsa-44-msis",
+      "problem_family": "module_sis",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-44 Section 13 Module-SIS Signature Forgery (FIPS 204)",
+      "input_model": "FIPS 204 ML-DSA-44 verification key and Section 13 inhomogeneous Module-SIS forgery relation over R = Z[x]/(x^256 + 1), q = 8380417, (k, l) = (4, 4)",
+      "parameters": {
+        "scheme": "ml-dsa-44-msis",
+        "n": 256,
+        "k_rows": 4,
+        "l_cols": 4,
+        "q": 8380417,
+        "gamma1": 131072,
+        "gamma2": 95232
+      }
+    },
+    {
+      "preset_id": "ml-dsa-65-msis",
+      "problem_family": "module_sis",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-65 Section 13 Module-SIS Signature Forgery (FIPS 204)",
+      "input_model": "FIPS 204 ML-DSA-65 verification key and Section 13 inhomogeneous Module-SIS forgery relation over R = Z[x]/(x^256 + 1), q = 8380417, (k, l) = (6, 5)",
+      "parameters": {
+        "scheme": "ml-dsa-65-msis",
+        "n": 256,
+        "k_rows": 6,
+        "l_cols": 5,
+        "q": 8380417,
+        "gamma1": 524288,
+        "gamma2": 261888
+      }
+    },
+    {
+      "preset_id": "ml-dsa-87-msis",
+      "problem_family": "module_sis",
+      "provider_module": "modules/06_mldsa_and_msis",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "ML-DSA-87 Section 13 Module-SIS Signature Forgery (FIPS 204)",
+      "input_model": "FIPS 204 ML-DSA-87 verification key and Section 13 inhomogeneous Module-SIS forgery relation over R = Z[x]/(x^256 + 1), q = 8380417, (k, l) = (8, 7)",
+      "parameters": {
+        "scheme": "ml-dsa-87-msis",
+        "n": 256,
+        "k_rows": 8,
+        "l_cols": 7,
+        "q": 8380417,
+        "gamma1": 524288,
+        "gamma2": 261888
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-128-1024-ternary",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 128, N = 1024, Ternary, log2 q = 26)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^1024 + 1), log2 q = 26, uniform ternary secret, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 1024,
+        "log2_q": 26,
+        "secret_dist": "Ternary",
+        "sigma_e": 3.19,
+        "lambda_target": 128
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-128-32768-ternary",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 128, N = 32768, Ternary, log2 q = 868)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^32768 + 1), log2 q = 868, uniform ternary secret, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 32768,
+        "log2_q": 868,
+        "secret_dist": "Ternary",
+        "sigma_e": 3.19,
+        "lambda_target": 128
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-192-4096-ternary",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 192, N = 4096, Ternary, log2 q = 73)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^4096 + 1), log2 q = 73, uniform ternary secret, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 4096,
+        "log2_q": 73,
+        "secret_dist": "Ternary",
+        "sigma_e": 3.19,
+        "lambda_target": 192
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-256-2048-ternary",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 256, N = 2048, Ternary, log2 q = 27)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^2048 + 1), log2 q = 27, uniform ternary secret, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 2048,
+        "log2_q": 27,
+        "secret_dist": "Ternary",
+        "sigma_e": 3.19,
+        "lambda_target": 256
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-256-4096-gaussian",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 256, N = 4096, Gaussian, log2 q = 58)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^4096 + 1), log2 q = 58, Gaussian secret sigma_s = 3.19, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 4096,
+        "log2_q": 58,
+        "secret_dist": "Gaussian",
+        "sigma_e": 3.19,
+        "lambda_target": 256
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-cic2025-256-131072-gaussian",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "FHE Ring-LWE (Bossuat et al. CiC 2025 Table 5.2: lambda = 256, N = 131072, Gaussian, log2 q = 1868)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^131072 + 1), log2 q = 1868, Gaussian secret sigma_s = 3.19, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 131072,
+        "log2_q": 1868,
+        "secret_dist": "Gaussian",
+        "sigma_e": 3.19,
+        "lambda_target": 256
+      }
+    },
+    {
+      "preset_id": "fhe-rlwe-highgap-32768-q150",
+      "problem_family": "ring_lwe_fhe",
+      "provider_module": "modules/05_mlkem_rlwe_and_fhe",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "High-Gap FHE Ring-LWE (N = 32768, Ternary, log2 q = 150)",
+      "input_model": "Ring-LWE sample (a, u = a s + e mod q) over R = Z[x]/(x^32768 + 1), log2 q = 150, uniform ternary secret, Gaussian error sigma_e = 3.19",
+      "parameters": {
+        "N": 32768,
+        "log2_q": 150,
+        "secret_dist": "Ternary",
+        "sigma_e": 3.19
+      }
+    },
+    {
+      "preset_id": "falcon-512-standard",
+      "problem_family": "falcon",
+      "label": "Standard Falcon-512 Key Recovery (NTRUgen Typical Key, n = 512, q = 12289)",
+      "input_model": "Falcon-512 public polynomial h = g f^{-1} mod (q, x^512 + 1), q = 12289, standard NTRUgen key with ||(f, g)||_2 ~= 1.17 sqrt(q) > sqrt(q)",
+      "parameters": {
+        "n": 512,
+        "q": 12289,
+        "key_regime": "standard_ntrugen",
+        "norm_over_sqrt_q": 1.17
+      }
+    },
+    {
+      "preset_id": "falcon-1024-standard",
+      "problem_family": "falcon",
+      "label": "Standard Falcon-1024 Key Recovery (NTRUgen Typical Key, n = 1024, q = 12289)",
+      "input_model": "Falcon-1024 public polynomial h = g f^{-1} mod (q, x^1024 + 1), q = 12289, standard NTRUgen key with ||(f, g)||_2 ~= 1.17 sqrt(q) > sqrt(q)",
+      "parameters": {
+        "n": 1024,
+        "q": 12289,
+        "key_regime": "standard_ntrugen",
+        "norm_over_sqrt_q": 1.17
+      }
+    },
+    {
+      "preset_id": "falcon-512-weak-key",
+      "problem_family": "falcon",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Falcon-512 Weak-Key Regime (nd_R(L) < sqrt(q), ~1.82% NTRUgen Tail)",
+      "input_model": "Falcon-512 public polynomial h = g f^{-1} mod (q, x^512 + 1), q = 12289, conditioned on weak-key regime tail nd_R(R(f, g)) < sqrt(q) (~1.82% of accepted NTRUgen keys)",
+      "parameters": {
+        "n": 512,
+        "q": 12289,
+        "key_regime": "sub_minkowski_weak_key",
+        "tail_fraction": 0.0182
+      }
+    },
+    {
+      "preset_id": "falcon-1024-weak-key",
+      "problem_family": "falcon",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Falcon-1024 Weak-Key Regime (nd_R(L) < sqrt(q), ~0.15% NTRUgen Tail)",
+      "input_model": "Falcon-1024 public polynomial h = g f^{-1} mod (q, x^1024 + 1), q = 12289, conditioned on weak-key regime tail nd_R(R(f, g)) < sqrt(q) (~0.15% of accepted NTRUgen keys)",
+      "parameters": {
+        "n": 1024,
+        "q": 12289,
+        "key_regime": "sub_minkowski_weak_key",
+        "tail_fraction": 0.0015
+      }
+    },
+    {
+      "preset_id": "ntru-cyclotomic-512-subminkowski",
+      "problem_family": "ntru",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Power-of-Two Cyclotomic Weak-Key Regime NTRU (n = 512, R = Z[x]/(x^512 + 1))",
+      "input_model": "NTRU public key h = g f^{-1} mod q over R = Z[x]/(x^512 + 1) in unique-decoding weak-key regime nd_R(R(f, g)) < sqrt(q)",
+      "parameters": {
+        "n": 512,
+        "q": 12289,
+        "ring_type": "power_of_two_cyclotomic",
+        "sub_minkowski": true
+      }
+    },
+    {
+      "preset_id": "ntru-hps-2048-509",
+      "problem_family": "ntru",
+      "label": "NTRU-HPS-2048-509 Key Recovery (Prime-Degree Quotient Z[x]/(x^509 - 1), q = 2048)",
+      "input_model": "Standardized NTRU-HPS-2048-509 public key over Z[x]/(x^509 - 1), q = 2048, fixed-weight ternary secret",
+      "parameters": {
+        "n": 509,
+        "q": 2048,
+        "ring_type": "prime_cyclotomic_quotient",
+        "largest_odd_prime_in_totient": 127,
+        "sub_minkowski": false
+      }
+    },
+    {
+      "preset_id": "ntru-hrss-701",
+      "problem_family": "ntru",
+      "label": "NTRU-HRSS-701 Key Recovery (Prime-Degree Cyclotomic Phi_701(x), q = 8192)",
+      "input_model": "Standardized NTRU-HRSS-701 public key over Z[x]/Phi_701(x), q = 8192, arbitrary ternary polynomials",
+      "parameters": {
+        "n": 701,
+        "q": 8192,
+        "ring_type": "prime_cyclotomic_quotient",
+        "largest_odd_prime_in_totient": 7,
+        "sub_minkowski": false
+      }
+    },
+    {
+      "preset_id": "hqc-128",
+      "problem_family": "code_based",
+      "label": "NIST HQC-128 Key Recovery (Binary Quasi-Cyclic Code over F_2[x]/(x^17669 - 1))",
+      "input_model": "HQC-128 public syndrome (h, s = x + h y mod (x^17669 - 1)) over F_2 with Hamming weight w = 66",
+      "parameters": {
+        "scheme": "hqc-128",
+        "n": 17669,
+        "q": 2,
+        "hamming_weight": 66,
+        "metric": "hamming"
+      }
+    },
+    {
+      "preset_id": "hqc-192",
+      "problem_family": "code_based",
+      "label": "NIST HQC-192 Key Recovery (Binary Quasi-Cyclic Code over F_2[x]/(x^35851 - 1))",
+      "input_model": "HQC-192 public syndrome (h, s = x + h y mod (x^35851 - 1)) over F_2 with Hamming weight w = 100",
+      "parameters": {
+        "scheme": "hqc-192",
+        "n": 35851,
+        "q": 2,
+        "hamming_weight": 100,
+        "metric": "hamming"
+      }
+    },
+    {
+      "preset_id": "hqc-256",
+      "problem_family": "code_based",
+      "label": "NIST HQC-256 Key Recovery (Binary Quasi-Cyclic Code over F_2[x]/(x^57637 - 1))",
+      "input_model": "HQC-256 public syndrome (h, s = x + h y mod (x^57637 - 1)) over F_2 with Hamming weight w = 131",
+      "parameters": {
+        "scheme": "hqc-256",
+        "n": 57637,
+        "q": 2,
+        "hamming_weight": 131,
+        "metric": "hamming"
+      }
+    },
+    {
+      "preset_id": "finite-field-codes-survey",
+      "problem_family": "code_based",
+      "label": "Finite-Field Code-Based Schemes (BIKE, Classic McEliece, LESS, MEDS, RYDE, CROSS)",
+      "input_model": "Hamming-metric, rank-metric, or code-equivalence public keys over finite fields F_q",
+      "parameters": {
+        "scheme": "finite_field_codes_survey",
+        "q": 2,
+        "metric": "hamming_rank_or_monomial_equivalence"
+      }
+    },
+    {
+      "preset_id": "qc-lee-kem-512",
+      "problem_family": "code_based",
+      "descent_module": "modules/04_rankl_section22_descent",
+      "label": "Smooth-Cyclotomic Short-Error Large-q Quasi-Cyclic Lee-Metric KEM (m = 512, q = 65521)",
+      "input_model": "Quasi-cyclic Lee-metric public key over (Z/65521Z)[x]/(x^512 + 1), module rank k = 2, unique-decoding Lee weight w_Lee <= 705",
+      "parameters": {
+        "scheme": "qc-lee-kem-512",
+        "m": 512,
+        "q": 65521,
+        "k_rank": 2,
+        "lee_weight": 705,
+        "metric": "lee_archimedean"
+      }
+    }
+  ]
+}

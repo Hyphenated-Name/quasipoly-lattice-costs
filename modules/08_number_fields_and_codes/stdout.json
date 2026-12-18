@@ -1,0 +1,584 @@
+{
+  "hqc_and_code_based_barriers": {
+    "asymptotic_canonical_line_const": 1.235397,
+    "cm_norm_gv_crossover_c_star": 0.352514,
+    "code_based_scheme_survey": {
+      "BIKE-L1": {
+        "cm_norm_density_pct": 27.69,
+        "r": 12323,
+        "status": "Unaffected (q=2 Euclidean slope inversion + CM norm above 11.00% GV)",
+        "w_row": 142
+      },
+      "CROSS-RSDP-127": {
+        "ambient_root_det": 7.0,
+        "expected_error_l2": 311.09,
+        "p": 127,
+        "status": "Unaffected (restricted subgroup elements remain dense in centered Z, ~38.4x above Minkowski)",
+        "subgroup_order_z": 7
+      },
+      "FuLeeca-I": {
+        "cauchy_schwarz_l2_lb": 856.7,
+        "exact_lee_gv_per_coord_rate_half": 47.0814,
+        "half_lee_gv_unique_decoding_radius": 31026.6,
+        "n": 1318,
+        "p": 65521,
+        "sqrt_p": 255.97,
+        "status": "Unaffected by lattice destabilization (Lee-GV weight sits ~3.35x above sqrt(p); broken classically by FuLeeca algebraic/sign attacks)",
+        "w_lee": 31102
+      },
+      "LESS-F127": {
+        "general_f127_monomial": "diag(64,64,1,1) maps LCD [4,2] code to self-dual code, breaking Corollary 42.6 Step 2 and [BOST19] projector equivariance",
+        "signed_permutation_pce": "Corollary 42.6 applies on trivial-hull LCD codes under {+-1} monomials"
+      },
+      "MEDS-F127": {
+        "status": "Unaffected (GL_n x GL_n matrix equivalence scrambles Euclidean norms and is non-isometric)"
+      },
+      "RYDE_and_RQC": {
+        "status": "Unaffected by quantum lattice algorithms (non-archimedean F_q-rank metric; RQC broken classically by algebraic MinRank)"
+      },
+      "Wave-128": {
+        "ambient_mod3_root_det": 1.4528,
+        "lifted_l2_norm": 89.33,
+        "n": 8492,
+        "q": 3,
+        "status": "Unaffected (high-weight ternary vectors sit far above mod-3 Minkowski bound)",
+        "w": 7980
+      },
+      "mceliece348864": {
+        "d_gv_dual_over_n": 0.2308,
+        "dqi_ell_over_n": 0.3658,
+        "k": 2720,
+        "n": 3488,
+        "status": "Unaffected (binary Goppa syndrome decoding; DQI radius > d_GV(C^perp))",
+        "t": 64
+      }
+    },
+    "hqc128_boolean_lift_prange_bits": {
+      "m=1": 132.4,
+      "m=2": 3643.3,
+      "m=3": 73867.5,
+      "m=4": 1160804.0
+    },
+    "hqc_concrete_audit": [
+      {
+        "ambient_k2_det_sqrt2": 1.4142,
+        "canonical_gm_over_sqrt_w_emp": 1.2348,
+        "cm_norm_log2_spurious_solutions": 3632.0,
+        "cm_norm_orbit_density_pct": 19.24,
+        "delta_step": 1262,
+        "gv_rate_half_pct": 11.0,
+        "lifted_secret_l2_sqrt_2wp1": 11.53,
+        "n": 17669,
+        "name": "HQC-128",
+        "ord_n_2": 17668,
+        "q_max_subfield_step": 631,
+        "w": 66
+      },
+      {
+        "ambient_k2_det_sqrt2": 1.4142,
+        "canonical_gm_over_sqrt_w_emp": 1.2348,
+        "cm_norm_log2_spurious_solutions": 8794.2,
+        "cm_norm_orbit_density_pct": 21.22,
+        "delta_step": 478,
+        "gv_rate_half_pct": 11.0,
+        "lifted_secret_l2_sqrt_2wp1": 14.18,
+        "n": 35851,
+        "name": "HQC-192",
+        "ord_n_2": 35850,
+        "q_max_subfield_step": 239,
+        "w": 100
+      },
+      {
+        "ambient_k2_det_sqrt2": 1.4142,
+        "canonical_gm_over_sqrt_w_emp": 1.2351,
+        "cm_norm_log2_spurious_solutions": 15302.9,
+        "cm_norm_orbit_density_pct": 22.31,
+        "delta_step": 3202,
+        "gv_rate_half_pct": 11.0,
+        "lifted_secret_l2_sqrt_2wp1": 16.22,
+        "n": 57637,
+        "name": "HQC-256",
+        "ord_n_2": 57636,
+        "q_max_subfield_step": 1601,
+        "w": 131
+      }
+    ],
+    "hypercube_and_pi_lattice": {
+      "Ls_equals_D_pub_L0_verified": true,
+      "hqc128_theorem_40_3b_flag_log2_factor": 156087946,
+      "hqc128_theorem_40_3b_min_flag_u": 17668
+    },
+    "pow2_tower_krawtchouk_biases_n16384_w66": {
+      "d=16": {
+        "hypergeom_krawtchouk_bias": 0.0001428934812600847,
+        "iid_piling_up_bias": 0.00014877552773782758,
+        "samples_needed_log2": 25.55
+      },
+      "d=32": {
+        "hypergeom_krawtchouk_bias": 0.013874733069176328,
+        "iid_piling_up_bias": 0.01412876632407946,
+        "samples_needed_log2": 12.34
+      },
+      "d=4": {
+        "hypergeom_krawtchouk_bias": 9.087789835497718e-21,
+        "iid_piling_up_bias": 1.3552527156068805e-20,
+        "samples_needed_log2": 133.15
+      },
+      "d=8": {
+        "hypergeom_krawtchouk_bias": 5.1221004013381285e-09,
+        "iid_piling_up_bias": 5.676013031152133e-09,
+        "samples_needed_log2": 55.08
+      }
+    },
+    "walsh_hadamard_and_dqi": {
+      "hadamard_with_uncomp_dual_subspace_mass": 1.0,
+      "hadamard_without_uncomp_within_shell_spread": 0.0,
+      "hqc128_cpa_dgv_over_N": 0.0615,
+      "hqc128_cpa_ell_over_N": 0.435,
+      "hqc128_keygen_dgv_over_N": 0.11,
+      "hqc128_keygen_ell_over_N": 0.439
+    }
+  },
+  "manuscript_reference": "Anthropic, 'Galactic quasi-polynomial quantum algorithms for integral and module lattices', November 2026 (commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b)",
+  "module": "08_number_fields_and_codes",
+  "number_field_towers_and_ntru_prime": {
+    "base_step_r1_cond1_verified_p": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "chebyshev_cond1_identities_verified_p": [
+      3,
+      5,
+      7
+    ],
+    "codifferent_m_tr_exact": {
+      "Q(zeta_10)+": 5,
+      "Q(zeta_12)+": 3,
+      "Q(zeta_14)+": 7,
+      "Q(zeta_15)+": 15,
+      "Q(zeta_16)+": 2,
+      "Q(zeta_18)+": 3,
+      "Q(zeta_20)+": 5,
+      "Q(zeta_21)+": 7,
+      "Q(zeta_24)+": 3,
+      "Q(zeta_25)+": 5,
+      "Q(zeta_27)+": 3,
+      "Q(zeta_28)+": 7,
+      "Q(zeta_30)+": 15,
+      "Q(zeta_36)+": 3,
+      "Q(zeta_45)+": 15,
+      "Q(zeta_5)+": 5,
+      "Q(zeta_63)+": 7,
+      "Q(zeta_7)+": 7,
+      "Q(zeta_8)+": 2,
+      "Q(zeta_84)+": 7,
+      "Q(zeta_864)+_closed_form": 3,
+      "Q(zeta_9)+": 3
+    },
+    "ntru_prime_galois_sp_certificates": [
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": true,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": 1,
+        "galois_group_certified": "S_653",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 23,
+        "jordan_witness_cycle_type": [
+          3,
+          16,
+          23,
+          77,
+          122,
+          124,
+          288
+        ],
+        "jordan_witness_prime_ell": 3,
+        "p": 653,
+        "part4_minimal_overfield_log2_degree": 5170.08,
+        "polynomial": "x^653 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          326
+        ]
+      },
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": true,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": 1,
+        "galois_group_certified": "S_761",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 19,
+        "jordan_witness_cycle_type": [
+          19,
+          60,
+          682
+        ],
+        "jordan_witness_prime_ell": 3,
+        "p": 761,
+        "part4_minimal_overfield_log2_degree": 6192.32,
+        "polynomial": "x^761 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          380
+        ]
+      },
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": true,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": 1,
+        "galois_group_certified": "S_857",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 5,
+        "jordan_witness_cycle_type": [
+          2,
+          3,
+          5,
+          229,
+          618
+        ],
+        "jordan_witness_prime_ell": 2,
+        "p": 857,
+        "part4_minimal_overfield_log2_degree": 7119.69,
+        "polynomial": "x^857 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          428
+        ]
+      },
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": true,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": 1,
+        "galois_group_certified": "S_953",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 643,
+        "jordan_witness_cycle_type": [
+          2,
+          6,
+          16,
+          20,
+          28,
+          60,
+          80,
+          98,
+          643
+        ],
+        "jordan_witness_prime_ell": 2,
+        "p": 953,
+        "part4_minimal_overfield_log2_degree": 8062.59,
+        "polynomial": "x^953 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          476
+        ]
+      },
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": false,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": -1,
+        "galois_group_certified": "S_1019",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 11,
+        "jordan_witness_cycle_type": [
+          11,
+          65,
+          92,
+          124,
+          727
+        ],
+        "jordan_witness_prime_ell": 7,
+        "p": 1019,
+        "part4_minimal_overfield_log2_degree": 8719.02,
+        "polynomial": "x^1019 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          509
+        ]
+      },
+      {
+        "blocks_part3_and_part4": true,
+        "discriminant_exact_isqrt_checked": true,
+        "discriminant_non_square_certified": true,
+        "discriminant_sign": 1,
+        "galois_group_certified": "S_1277",
+        "intermediate_subfields_count": 0,
+        "jordan_isolated_prime_cycle_q": 7,
+        "jordan_witness_cycle_type": [
+          2,
+          3,
+          7,
+          111,
+          498,
+          656
+        ],
+        "jordan_witness_prime_ell": 2,
+        "p": 1277,
+        "part4_minimal_overfield_log2_degree": 11340.94,
+        "polynomial": "x^1277 - x - 1",
+        "primitivity_source": "Selmer [Sel56, Thm 1] irreducibility + prime degree p",
+        "signature_r1_r2": [
+          1,
+          638
+        ]
+      }
+    ],
+    "prop30_5_minimal_overfield_group_checks": [
+      {
+        "family": "Radical Q(2^(1/3))",
+        "k_K_star_conj_classes": 3,
+        "n_F": 3,
+        "n_K_star": 6,
+        "order_G": 6,
+        "order_U_star": 1
+      },
+      {
+        "family": "Radical Q(3^(1/4))",
+        "k_K_star_conj_classes": 2,
+        "n_F": 4,
+        "n_K_star": 4,
+        "order_G": 8,
+        "order_U_star": 2
+      },
+      {
+        "family": "Radical Q(2^(1/5))",
+        "k_K_star_conj_classes": 5,
+        "n_F": 5,
+        "n_K_star": 20,
+        "order_G": 20,
+        "order_U_star": 1
+      },
+      {
+        "family": "Radical Q(2^(1/7))",
+        "k_K_star_conj_classes": 7,
+        "n_F": 7,
+        "n_K_star": 42,
+        "order_G": 42,
+        "order_U_star": 1
+      },
+      {
+        "family": "Radical Q(3^(1/8))",
+        "k_K_star_conj_classes": 4,
+        "n_F": 8,
+        "n_K_star": 16,
+        "order_G": 32,
+        "order_U_star": 2
+      },
+      {
+        "family": "Generic S_5 (r_2 = 2)",
+        "k_K_star_conj_classes": 15,
+        "n_F": 5,
+        "n_K_star": 120,
+        "order_G": 120,
+        "order_U_star": 1
+      }
+    ],
+    "sylow_bottom_heavy_ordering_iv60": [
+      {
+        "bottom_heavy_N0_1_two_log2_M_sq_ub": 2636829096.56,
+        "bottom_heavy_full_tower_max_two_log2_M_sq_ub": 6388935452.48,
+        "conductor_m": 625,
+        "construction_24_6_min_prime_norm_q_p": 5,
+        "m_tr_real": 5,
+        "q_max": 5,
+        "real_degree_N": 250,
+        "sylow_step_ordering_algebraic_status": "[Proved]",
+        "top_heavy_two_log2_M_sq_ub": 6556654579.63,
+        "top_over_bottom_full_tower_ratio": 1.03,
+        "top_over_bottom_ratio": 2.49,
+        "tower_gate_bound_evidence_status": "[Conditional: Remark 23.10 non-dyadic cyclotomic Lemma 23.1(c),(e) unit-regulator clearing and Construction 24.6 degree-1 prime-ideal norm q_p]"
+      },
+      {
+        "bottom_heavy_N0_1_two_log2_M_sq_ub": 77358226.1,
+        "bottom_heavy_full_tower_max_two_log2_M_sq_ub": 77358226.1,
+        "conductor_m": 769,
+        "construction_24_6_min_prime_norm_q_p": 769,
+        "m_tr_real": 769,
+        "q_max": 3,
+        "real_degree_N": 384,
+        "sylow_step_ordering_algebraic_status": "[Proved]",
+        "top_heavy_two_log2_M_sq_ub": 207816753.72,
+        "top_over_bottom_full_tower_ratio": 2.69,
+        "top_over_bottom_ratio": 2.69,
+        "tower_gate_bound_evidence_status": "[Conditional: Remark 23.10 non-dyadic cyclotomic Lemma 23.1(c),(e) unit-regulator clearing and Construction 24.6 degree-1 prime-ideal norm q_p]"
+      },
+      {
+        "bottom_heavy_N0_1_two_log2_M_sq_ub": 77358226.1,
+        "bottom_heavy_full_tower_max_two_log2_M_sq_ub": 176030699.25,
+        "conductor_m": 864,
+        "construction_24_6_min_prime_norm_q_p": 863,
+        "m_tr_real": 3,
+        "q_max": 3,
+        "real_degree_N": 144,
+        "sylow_step_ordering_algebraic_status": "[Proved]",
+        "top_heavy_two_log2_M_sq_ub": 213419120.61,
+        "top_over_bottom_full_tower_ratio": 1.21,
+        "top_over_bottom_ratio": 2.76,
+        "tower_gate_bound_evidence_status": "[Conditional: Remark 23.10 non-dyadic cyclotomic Lemma 23.1(c),(e) unit-regulator clearing and Construction 24.6 degree-1 prime-ideal norm q_p]"
+      }
+    ],
+    "sylvester_trace_signature_obstruction": [
+      {
+        "field": "Q(2^(1/3))",
+        "min_negative_eigenvalues_observed": 1,
+        "signature": [
+          1,
+          1
+        ]
+      },
+      {
+        "field": "Q(2^(1/4))",
+        "min_negative_eigenvalues_observed": 1,
+        "signature": [
+          2,
+          1
+        ]
+      },
+      {
+        "field": "NTRU_Prime_p7",
+        "min_negative_eigenvalues_observed": 3,
+        "signature": [
+          1,
+          3
+        ]
+      }
+    ],
+    "tower_splitting_thresholds": [
+      {
+        "degree_n": 256,
+        "delta_step": 4,
+        "f_step": 6,
+        "family": "Q(zeta_512) (2^9)",
+        "min_prime_norm_q_p": 2,
+        "part3_regime": "[Proved] Quasi-polynomial real O_E subroutine (RankTwo f_step=6 > conditional CM f_top=2 at k=2; top-level dominates for k>=3)",
+        "q_max": 2
+      },
+      {
+        "degree_n": 486,
+        "delta_step": 6,
+        "f_step": 15,
+        "family": "Q(zeta_729) (3^6)",
+        "min_prime_norm_q_p": 3,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (RankTwo > conditional CM f_top for k<=4; top-level dominates for k>=5)",
+        "q_max": 3
+      },
+      {
+        "degree_n": 500,
+        "delta_step": 10,
+        "f_step": 45,
+        "family": "Q(zeta_625) (5^4)",
+        "min_prime_norm_q_p": 5,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (RankTwo > conditional CM f_top for k<=7; top-level dominates for k>=8)",
+        "q_max": 5
+      },
+      {
+        "degree_n": 294,
+        "delta_step": 14,
+        "f_step": 91,
+        "family": "Q(zeta_343) (7^3)",
+        "min_prime_norm_q_p": 7,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (RankTwo > conditional CM f_top for k<=9)",
+        "q_max": 7
+      },
+      {
+        "degree_n": 256,
+        "delta_step": 4,
+        "f_step": 6,
+        "family": "Q(zeta_257) (Fermat prime)",
+        "min_prime_norm_q_p": 257,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (smooth p-1)",
+        "q_max": 2
+      },
+      {
+        "degree_n": 768,
+        "delta_step": 6,
+        "f_step": 15,
+        "family": "Q(zeta_769) (Pierpont 3*2^8+1)",
+        "min_prime_norm_q_p": 769,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (Sylow bottom-heavy 2.69x full-tower gain)",
+        "q_max": 3
+      },
+      {
+        "degree_n": 288,
+        "delta_step": 6,
+        "f_step": 15,
+        "family": "Q(zeta_864) (composite 2^5*3^3)",
+        "min_prime_norm_q_p": 863,
+        "part3_regime": "[Conditional: Remark 23.10] Quasi-polynomial (m_tr=3; Sylow 1.21x full-tower / 2.76x base-step gain)",
+        "q_max": 3
+      },
+      {
+        "degree_n": 502,
+        "delta_step": 502,
+        "f_step": 125751,
+        "family": "Q(zeta_503) (safe prime 2*251+1)",
+        "min_prime_norm_q_p": 503,
+        "part3_regime": "Super-exponential Part 3 ([Conditional: Remark 23.10]); [Proved] QP Part 4 Ideal-SVP",
+        "q_max": 251
+      },
+      {
+        "degree_n": 256,
+        "delta_step": 4,
+        "f_step": 6,
+        "family": "Q(sqrt p_1,...,sqrt p_8) (abelian real)",
+        "min_prime_norm_q_p": "field_dependent (e.g. 2 inert when p_i === 5 mod 8)",
+        "part3_regime": "Unknown (unestablished Lemma 23.1(c),(e) unit-regulator growth Omega(ln p_i) and split-prime norms q_p); [Proved] 2^{O(log_2^2 n)} Part 4 Ideal-SVP",
+        "q_max": 2
+      }
+    ]
+  },
+  "static_ast_hygiene": {
+    "zero_ast_assert": true,
+    "zero_ast_while": true
+  },
+  "sub_minkowski_lee_qc_collapse": {
+    "cm_bishape_evidence_status": "[Conditional: off-diagonal CM Hermitian lift outside the proved scope of Module 03]",
+    "cyclotomic_conductor": 1024,
+    "half_lee_gv_radius_length_2m": 24105.7,
+    "k2_conditional_cm_bishape_complete_log2_gates_ub": 17972283.95,
+    "k2_conditional_cm_bishape_complete_log2_gates_ub_dec": "17972283.95",
+    "k2_hkz_endpoint_log2_gates": 691405.71,
+    "k2_max_admissible_l2_lb": 26.56,
+    "k2_max_ternary_lee_weight": 705,
+    "k2_outer_only_conditional_cm_bishape_dyadic_richardson_log2_gates_ub": 2018297.96,
+    "k2_outer_only_conditional_cm_bishape_dyadic_richardson_log2_gates_ub_dec": "2018297.96",
+    "k2_outer_only_conditional_cm_bishape_dyadic_richardson_two_log2_M_sq_ub": 1972209.39,
+    "k2_outer_only_conditional_cm_bishape_pre_richardson_log2_gates_ub": 2079089.48,
+    "k2_outer_only_without_bkz_h1_h4_dyadic_richardson_log2_gates": 633914.41,
+    "k2_proved_real_subfield_subroutine_log2_gates_ub": 19183336.41,
+    "k2_proved_real_subfield_subroutine_log2_gates_ub_dec": "19183336.41",
+    "k2_real_on_without_bkz_h1_h4_complete_log2_gates": 5473164.26,
+    "k2_without_bkz_h1_h4_complete_log2_gates": 4993674.79,
+    "k3_conditional_cm_bishape_complete_log2_gates_ub": 24057322.63,
+    "k3_conditional_cm_bishape_complete_log2_gates_ub_dec": "24057322.63",
+    "k3_hkz_endpoint_log2_gates": 4677227.04,
+    "k3_outer_conditional_cm_bishape_dyadic_richardson_log2_gates_ub": 24057322.63,
+    "k3_outer_conditional_cm_bishape_dyadic_richardson_log2_gates_ub_dec": "24057322.63",
+    "k3_outer_conditional_cm_bishape_dyadic_richardson_two_log2_M_sq_ub": 23896698.49,
+    "k3_outer_conditional_cm_bishape_pre_richardson_log2_gates_ub": 24839928.37,
+    "k3_outer_without_bkz_h1_h4_dyadic_richardson_log2_gates": 7635414.83,
+    "k3_proved_real_subfield_subroutine_log2_gates_ub": 189128775.06,
+    "k3_proved_real_subfield_subroutine_log2_gates_ub_dec": "189128775.06",
+    "k3_real_on_without_bkz_h1_h4_complete_log2_gates": 45980565.61,
+    "k3_scaled_kannan_max_admissible_l2_lb": 12.64,
+    "k3_scaled_kannan_max_ternary_lee_weight": 159,
+    "k3_without_bkz_h1_h4_complete_log2_gates": 7635414.83,
+    "modulus_q": 65521,
+    "ring": "(Z/65521 Z)[X]/(X^512 + 1)",
+    "ring_degree_m": 512,
+    "t0_512_certified_ub": 9.4484,
+    "t0_512_certified_ub_dec": "9.4484",
+    "tamper_a0_negative_control_rejected": true
+  }
+}

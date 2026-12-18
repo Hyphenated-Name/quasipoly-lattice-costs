@@ -1,0 +1,615 @@
+{
+  "falcon_key_and_forgery_audit": {
+    "forgery_and_substitute_rigidity": {
+      "1024": {
+        "arakelov_outside_L_floor_lb": 94.748514,
+        "beta_sig": 8382.43,
+        "corollary_13_2b_close_vector_bound_lb": 48175.28,
+        "corollary_13_2b_eps_2m4_forgery_log2_prob_ub": -3322.35,
+        "gh_l2_Mh_lb": 1216.51,
+        "gpv_max_gen_norm_01pct_ub": 481.78,
+        "gpv_max_gen_norm_01pct_ub_dec": "481.78",
+        "gpv_max_gen_norm_50pct_ub": 464.38,
+        "gpv_max_gen_norm_50pct_ub_dec": "464.38",
+        "gpv_smoothing_eta_2m40_ub": 439.33,
+        "gpv_smoothing_eta_2m40_ub_dec": "439.33",
+        "gpv_strictly_below_gh_Mh": true,
+        "n": 1024,
+        "section13_coset_forgery_log2_prob_ub": -2919.14,
+        "section13_coset_forgery_log2_prob_ub_dec": "-2919.14",
+        "section13_min_grover_log2_calls_lb": 1459.57,
+        "section13_min_rms_norm_lb": 36133.36,
+        "section13_rms_over_beta_sig_lb": 4.31,
+        "section38_smoothing_forgery_log2_prob_ub": -4487.07,
+        "section38_smoothing_forgery_log2_prob_ub_dec": "-4487.07",
+        "section38_smoothing_sigma_lb": 1381.95,
+        "theorem_b_d_eps_2m4_forgery_log2_prob_ub": -3322.35,
+        "theorem_b_d_eps_2m4_forgery_log2_prob_ub_dec": "-3322.35",
+        "theorem_b_d_eps_half_forgery_log2_prob_ub": -3180.13,
+        "theorem_b_d_eps_half_forgery_log2_prob_ub_dec": "-3180.13",
+        "theorem_b_d_eps_half_rms_norm_lb": 39650.86,
+        "theorem_b_d_eps_half_sigma_lb": 876.16,
+        "tilted_coset_width_s_theta_lb": 464.29
+      },
+      "512": {
+        "arakelov_outside_L_floor_lb": 94.748514,
+        "beta_sig": 5833.92,
+        "corollary_13_2b_close_vector_bound_lb": 26834.49,
+        "corollary_13_2b_eps_2m4_forgery_log2_prob_ub": -1274.16,
+        "gh_l2_Mh_lb": 861.75,
+        "gpv_max_gen_norm_01pct_ub": 481.69,
+        "gpv_max_gen_norm_01pct_ub_dec": "481.69",
+        "gpv_max_gen_norm_50pct_ub": 457.14,
+        "gpv_max_gen_norm_50pct_ub_dec": "457.14",
+        "gpv_smoothing_eta_2m40_ub": 435.08,
+        "gpv_smoothing_eta_2m40_ub_dec": "435.08",
+        "gpv_strictly_below_gh_Mh": true,
+        "n": 512,
+        "section13_coset_forgery_log2_prob_ub": -1008.29,
+        "section13_coset_forgery_log2_prob_ub_dec": "-1008.29",
+        "section13_min_grover_log2_calls_lb": 504.14,
+        "section13_min_rms_norm_lb": 18066.68,
+        "section13_rms_over_beta_sig_lb": 3.09,
+        "section38_smoothing_forgery_log2_prob_ub": -1767.43,
+        "section38_smoothing_forgery_log2_prob_ub_dec": "-1767.43",
+        "section38_smoothing_sigma_lb": 977.19,
+        "theorem_b_d_eps_2m4_forgery_log2_prob_ub": -1274.16,
+        "theorem_b_d_eps_2m4_forgery_log2_prob_ub_dec": "-1274.16",
+        "theorem_b_d_eps_half_forgery_log2_prob_ub": -1181.32,
+        "theorem_b_d_eps_half_forgery_log2_prob_ub_dec": "-1181.32",
+        "theorem_b_d_eps_half_rms_norm_lb": 20553.93,
+        "theorem_b_d_eps_half_sigma_lb": 642.31,
+        "tilted_coset_width_s_theta_lb": 456.98
+      }
+    },
+    "gamma2_mean_slope_excess_nats_interval": [
+      "0.02182232607",
+      "0.02182232608"
+    ],
+    "generic_p2_s1_place_modulus_ratio_n16_lb": 10.15317,
+    "generic_p2_s_lt_n_violates_rational_det_cm_bishape": true,
+    "gs_existence_floor_gamma_min_interval": [
+      "1.144744448",
+      "1.144744449"
+    ],
+    "kannan_rank3_critical_ratio_ub": "0.6204032395",
+    "ntrugen_weak_key_monte_carlo": {
+      "1024": {
+        "accepted_keys": 8000,
+        "all_accepted_weak_keys_exact_resultant_coprime": true,
+        "all_accepted_weak_keys_ffldl_2n_leaves_verified": true,
+        "all_keys_norm_over_sqrt_q_median": 1.1621,
+        "b1_only_filtered_weak_pct": 22.0,
+        "b2_star_gs_filter_enforced": true,
+        "candidate_pairs_drawn": 176128,
+        "generic_p2_sparsification_s_median": 73,
+        "generic_p2_sparsification_s_worst_case": 464,
+        "p_weak_pct": 0.15,
+        "p_weak_wilson95_pct": [
+          0.085,
+          0.263
+        ],
+        "subsample_exact_resultant_checked": 150,
+        "subsample_exact_resultant_coprime": 147,
+        "unfiltered_weak_pct": 10.42,
+        "weak_b2_star_over_sqrt_q_median": 1.1641,
+        "weak_candidates_exact_resultant_checked": 12,
+        "weak_candidates_exact_resultant_rejected": 0,
+        "weak_delta_median_nats": 0.00168,
+        "weak_key_count": 12,
+        "weak_norm_over_sqrt_q_median": 1.1306
+      },
+      "512": {
+        "accepted_keys": 5000,
+        "all_accepted_weak_keys_exact_resultant_coprime": true,
+        "all_accepted_weak_keys_ffldl_2n_leaves_verified": true,
+        "all_keys_norm_over_sqrt_q_median": 1.1584,
+        "b1_only_filtered_weak_pct": 37.79,
+        "b2_star_gs_filter_enforced": true,
+        "candidate_pairs_drawn": 73728,
+        "generic_p2_sparsification_s_median": 35,
+        "generic_p2_sparsification_s_worst_case": 232,
+        "p_weak_pct": 1.82,
+        "p_weak_wilson95_pct": [
+          1.484,
+          2.23
+        ],
+        "subsample_exact_resultant_checked": 150,
+        "subsample_exact_resultant_coprime": 150,
+        "unfiltered_weak_pct": 19.75,
+        "weak_b2_star_over_sqrt_q_median": 1.1646,
+        "weak_candidates_exact_resultant_checked": 91,
+        "weak_candidates_exact_resultant_rejected": 0,
+        "weak_delta_median_nats": 0.00262,
+        "weak_key_count": 91,
+        "weak_norm_over_sqrt_q_median": 1.1255
+      }
+    },
+    "smallest_odd_prime_ideal_norm_in_Z_zeta_2n": 12289
+  },
+  "falcon_rank2_cm_bishape_and_baselines": {
+    "falcon_destabilizing_key_benchmarks": {
+      "Falcon-1024": {
+        "conditional_cm_bishape_subroutine": {
+          "baseline_complete_with_ranktwo_log2_gates_ub": 20026114.58,
+          "baseline_outer_only_log2_gates_ub": 2247690.67,
+          "baseline_unopt_log2_M_all_ub": 1048.1268,
+          "construction_23_4_ranktwo_inner_delta4_log2_gates_ub": 19183405.24,
+          "evidence_status": "[Conditional: off-diagonal CM Hermitian lift outside the proved scope of Module 03]",
+          "inequalities_certified": 39,
+          "log2_D_ub": 509.4818,
+          "log2_M_all_ub": 1030.9636,
+          "log2_copies_e2e_ub": 19060209.6,
+          "log2_copies_e2e_ub_dec": "19060209.60",
+          "log2_gates_e2e_ub": 19185987.74,
+          "log2_gates_e2e_ub_dec": "19185987.74",
+          "outer_only_log2_gates_ub": 2173785.15,
+          "outer_only_log2_gates_ub_dec": "2173785.15",
+          "saved_log2_M_all_bits": 17.1632,
+          "two_log2_M_sq_ub": 2125771.89,
+          "two_log2_M_sq_ub_dec": "2125771.89"
+        },
+        "heuristic_bkz_baselines": {
+          "evidence_status": "[Heuristic: GSA + Core-SVP]",
+          "forgery_beta_d4f": 884,
+          "forgery_beta_stirling": 952,
+          "forgery_quantum_noqram_lmvdp15_log2_gates": 252.3,
+          "forgery_quantum_qram_hkkl26_log2_gates": 218.3,
+          "key_recovery_beta": 973,
+          "key_recovery_beta_d4f": 904,
+          "key_recovery_quantum_noqram_lmvdp15_log2_gates": 257.8,
+          "key_recovery_quantum_qram_hkkl26_log2_gates": 223.3
+        },
+        "heuristic_without_bkz_and_bkz_beta": {
+          "evidence_status": "[Heuristic: H1-H4 + dyadic Richardson + uniform D_1=4*M + conditioned Babai (real O_N zero-lift + conditional CM)]",
+          "log2_D": 287.6777,
+          "log2_M_all": 587.3555,
+          "outer_only_without_bkz_log2_gates": 697045.81,
+          "real_on_without_bkz_ell2_complete_log2_gates": 5973977.99,
+          "remark_23_8_cn11_bkz_beta_sweep": [
+            {
+              "bkz_beta": 50,
+              "inner_classical_ops_log2": 1516.4,
+              "inner_classical_ops_per_visit_log2": 46.24,
+              "is_hkz_endpoint": false,
+              "ln_a0": 14.4127,
+              "log2_quantum_gates": 5474653.37,
+              "root_hermite_delta0": 1.012065
+            },
+            {
+              "bkz_beta": 80,
+              "inner_classical_ops_log2": 1522.42,
+              "inner_classical_ops_per_visit_log2": 52.26,
+              "is_hkz_endpoint": false,
+              "ln_a0": 14.4127,
+              "log2_quantum_gates": 5474653.37,
+              "root_hermite_delta0": 1.010263
+            },
+            {
+              "bkz_beta": 120,
+              "inner_classical_ops_log2": 1534.02,
+              "inner_classical_ops_per_visit_log2": 63.86,
+              "is_hkz_endpoint": false,
+              "ln_a0": 14.4127,
+              "log2_quantum_gates": 5474653.37,
+              "root_hermite_delta0": 1.008435
+            },
+            {
+              "bkz_beta": 200,
+              "inner_classical_ops_log2": 1557.25,
+              "inner_classical_ops_per_visit_log2": 87.09,
+              "is_hkz_endpoint": false,
+              "ln_a0": 14.4127,
+              "log2_quantum_gates": 5474653.37,
+              "root_hermite_delta0": 1.006283
+            },
+            {
+              "bkz_beta": 300,
+              "inner_classical_ops_log2": 1586.26,
+              "inner_classical_ops_per_visit_log2": 116.1,
+              "is_hkz_endpoint": false,
+              "ln_a0": 14.4127,
+              "log2_quantum_gates": 5474653.37,
+              "root_hermite_delta0": 1.004842
+            },
+            {
+              "bkz_beta": 1024,
+              "inner_classical_ops_log2": 1850.94,
+              "inner_classical_ops_per_visit_log2": 318.01,
+              "is_hkz_endpoint": true,
+              "ln_a0": 17.2015,
+              "log2_quantum_gates": 757454.8,
+              "root_hermite_delta0": 1.002007
+            }
+          ],
+          "section_22_hybrid_ell3_hkz_log2_gates": 5476545.42,
+          "two_log2_M_sq": 689972.94,
+          "without_bkz_ell2_complete_log2_gates": 5474653.37,
+          "without_bkz_ell2_inner_classical_ops_per_visit_log2": 46.0
+        },
+        "n": 1024,
+        "proved_real_subfield_subroutine": {
+          "complete_with_ranktwo_log2_copies_ub": 20299610.99,
+          "complete_with_ranktwo_log2_copies_ub_dec": "20299610.99",
+          "complete_with_ranktwo_log2_gates_ub": 20429386.72,
+          "complete_with_ranktwo_log2_gates_ub_dec": "20429386.72",
+          "evidence_status": "[Proved] (Part-3/Part-5 subroutine collimation bound, 60-digit mpmath.iv Real O_N delta=4)",
+          "outer_delta4_log2_M_all_ub": 3184.1646,
+          "outer_delta4_log2_gates_ub": 20429386.72,
+          "outer_delta4_log2_gates_ub_dec": "20429386.72"
+        },
+        "q": 12289,
+        "rank_k": 2
+      },
+      "Falcon-512": {
+        "conditional_cm_bishape_subroutine": {
+          "baseline_complete_with_ranktwo_log2_gates_ub": 18784229.96,
+          "baseline_outer_only_log2_gates_ub": 2089320.17,
+          "baseline_unopt_log2_M_all_ub": 1010.088,
+          "construction_23_4_ranktwo_inner_delta4_log2_gates_ub": 17969796.04,
+          "evidence_status": "[Conditional: off-diagonal CM Hermitian lift outside the proved scope of Module 03]",
+          "inequalities_certified": 39,
+          "log2_D_ub": 491.0141,
+          "log2_M_all_ub": 993.0281,
+          "log2_copies_e2e_ub": 17856544.39,
+          "log2_copies_e2e_ub_dec": "17856544.39",
+          "log2_gates_e2e_ub": 17972283.95,
+          "log2_gates_e2e_ub_dec": "17972283.95",
+          "outer_only_log2_gates_ub": 2018297.96,
+          "outer_only_log2_gates_ub_dec": "2018297.96",
+          "saved_log2_M_all_bits": 17.06,
+          "two_log2_M_sq_ub": 1972209.39,
+          "two_log2_M_sq_ub_dec": "1972209.39"
+        },
+        "heuristic_bkz_baselines": {
+          "evidence_status": "[Heuristic: GSA + Core-SVP]",
+          "forgery_beta_d4f": 374,
+          "forgery_beta_stirling": 411,
+          "forgery_quantum_noqram_lmvdp15_log2_gates": 108.9,
+          "forgery_quantum_qram_hkkl26_log2_gates": 92.4,
+          "key_recovery_beta": 481,
+          "key_recovery_beta_d4f": 440,
+          "key_recovery_quantum_noqram_lmvdp15_log2_gates": 127.5,
+          "key_recovery_quantum_qram_hkkl26_log2_gates": 108.7
+        },
+        "heuristic_without_bkz_and_bkz_beta": {
+          "evidence_status": "[Heuristic: H1-H4 + dyadic Richardson + uniform D_1=4*M + conditioned Babai (real O_N zero-lift + conditional CM)]",
+          "log2_D": 274.3148,
+          "log2_M_all": 559.6295,
+          "outer_only_without_bkz_log2_gates": 633914.41,
+          "real_on_without_bkz_ell2_complete_log2_gates": 5473164.26,
+          "remark_23_8_cn11_bkz_beta_sweep": [
+            {
+              "bkz_beta": 50,
+              "inner_classical_ops_log2": 1444.48,
+              "inner_classical_ops_per_visit_log2": 43.25,
+              "is_hkz_endpoint": false,
+              "ln_a0": 12.9211,
+              "log2_quantum_gates": 4993674.79,
+              "root_hermite_delta0": 1.012065
+            },
+            {
+              "bkz_beta": 80,
+              "inner_classical_ops_log2": 1452.36,
+              "inner_classical_ops_per_visit_log2": 51.12,
+              "is_hkz_endpoint": false,
+              "ln_a0": 12.9211,
+              "log2_quantum_gates": 4993674.79,
+              "root_hermite_delta0": 1.010263
+            },
+            {
+              "bkz_beta": 120,
+              "inner_classical_ops_log2": 1463.9,
+              "inner_classical_ops_per_visit_log2": 62.66,
+              "is_hkz_endpoint": false,
+              "ln_a0": 12.9211,
+              "log2_quantum_gates": 4993674.79,
+              "root_hermite_delta0": 1.008435
+            },
+            {
+              "bkz_beta": 200,
+              "inner_classical_ops_log2": 1486.93,
+              "inner_classical_ops_per_visit_log2": 85.69,
+              "is_hkz_endpoint": false,
+              "ln_a0": 12.9211,
+              "log2_quantum_gates": 4993674.79,
+              "root_hermite_delta0": 1.006283
+            },
+            {
+              "bkz_beta": 300,
+              "inner_classical_ops_log2": 1515.57,
+              "inner_classical_ops_per_visit_log2": 114.33,
+              "is_hkz_endpoint": false,
+              "ln_a0": 12.9211,
+              "log2_quantum_gates": 4993674.79,
+              "root_hermite_delta0": 1.004842
+            },
+            {
+              "bkz_beta": 512,
+              "inner_classical_ops_log2": 1632.14,
+              "inner_classical_ops_per_visit_log2": 168.5,
+              "is_hkz_endpoint": true,
+              "ln_a0": 15.688,
+              "log2_quantum_gates": 691405.71,
+              "root_hermite_delta0": 1.003347
+            }
+          ],
+          "section_22_hybrid_ell3_hkz_log2_gates": 4995483.36,
+          "two_log2_M_sq": 626370.42,
+          "without_bkz_ell2_complete_log2_gates": 4993674.79,
+          "without_bkz_ell2_inner_classical_ops_per_visit_log2": 42.0
+        },
+        "n": 512,
+        "proved_real_subfield_subroutine": {
+          "complete_with_ranktwo_log2_copies_ub": 19057627.03,
+          "complete_with_ranktwo_log2_copies_ub_dec": "19057627.03",
+          "complete_with_ranktwo_log2_gates_ub": 19183336.41,
+          "complete_with_ranktwo_log2_gates_ub_dec": "19183336.41",
+          "evidence_status": "[Proved] (Part-3/Part-5 subroutine collimation bound, 60-digit mpmath.iv Real O_N delta=4)",
+          "outer_delta4_log2_M_all_ub": 3085.1679,
+          "outer_delta4_log2_gates_ub": 19183336.41,
+          "outer_delta4_log2_gates_ub_dec": "19183336.41"
+        },
+        "q": 12289,
+        "rank_k": 2
+      }
+    },
+    "section18_flag_vanishing_form_identically_zero": true,
+    "section18_veronese_hermitian_span_dims": {
+      "m=1": 4,
+      "m=2": 9,
+      "m=3": 16,
+      "m=4": 25
+    }
+  },
+  "manuscript_reference": "Anthropic, 'Galactic quasi-polynomial quantum algorithms for integral and module lattices', November 2026 (commit 6bb031d7ecd6f25331359cd20e5d4333f389da9b)",
+  "module": "07_falcon_ntru_and_orders",
+  "nonmaximal_order_singular_lattices": {
+    "composite_conductor_prime_localization_check": {
+      "colon_invertibility_defect_index": 3,
+      "eliminated_coprime_conductor_factor": 3,
+      "exact_lattice_conductor_f_I": 2,
+      "global_conductor_f0": 6,
+      "ideal": "6 Z + 12 Z i",
+      "multiplier_ring_conductor_f_OI": 2,
+      "order": "Z + 6 Z[i]",
+      "singular_non_invertible_over_O6": true
+    },
+    "dyadic_order_checks": [
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 5,
+        "colon_invertibility_defect_index": 2,
+        "conductor_f0": 2,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 2,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 1,
+        "f_kappa_conductor_ideal_colon_defect": 2,
+        "f_multiplier_ring_O_J_sing": 1,
+        "field": "Q(i)",
+        "index_IOK_over_I": 2,
+        "index_OK_over_Of0": 2,
+        "kappa": 1,
+        "non_gorenstein_defect_over_OI": 1,
+        "non_gorenstein_sharp_f0_verified": false,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": true,
+        "trace_form_gram_det": 4
+      },
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 5,
+        "colon_invertibility_defect_index": 2,
+        "conductor_f0": 4,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 2,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 2,
+        "f_kappa_conductor_ideal_colon_defect": 4,
+        "f_multiplier_ring_O_J_sing": 2,
+        "field": "Q(i)",
+        "index_IOK_over_I": 4,
+        "index_OK_over_Of0": 4,
+        "kappa": 2,
+        "non_gorenstein_defect_over_OI": 1,
+        "non_gorenstein_sharp_f0_verified": false,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": true,
+        "trace_form_gram_det": 16
+      },
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 5,
+        "colon_invertibility_defect_index": 2,
+        "conductor_f0": 8,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 2,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 4,
+        "f_kappa_conductor_ideal_colon_defect": 8,
+        "f_multiplier_ring_O_J_sing": 4,
+        "field": "Q(i)",
+        "index_IOK_over_I": 8,
+        "index_OK_over_Of0": 8,
+        "kappa": 3,
+        "non_gorenstein_defect_over_OI": 1,
+        "non_gorenstein_sharp_f0_verified": false,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": true,
+        "trace_form_gram_det": 64
+      },
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 17,
+        "colon_invertibility_defect_index": 2,
+        "conductor_f0": 2,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 4,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 2,
+        "f_kappa_conductor_ideal_colon_defect": 2,
+        "f_multiplier_ring_O_J_sing": 2,
+        "field": "Q(zeta_8)",
+        "index_IOK_over_I": 8,
+        "index_OK_over_Of0": 8,
+        "kappa": 1,
+        "non_gorenstein_defect_over_OI": 2,
+        "non_gorenstein_sharp_f0_verified": true,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": false,
+        "trace_form_gram_det": 64
+      },
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 17,
+        "colon_invertibility_defect_index": 4,
+        "conductor_f0": 4,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 4,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 2,
+        "f_kappa_conductor_ideal_colon_defect": 4,
+        "f_multiplier_ring_O_J_sing": 2,
+        "field": "Q(zeta_8)",
+        "index_IOK_over_I": 64,
+        "index_OK_over_Of0": 64,
+        "kappa": 2,
+        "non_gorenstein_defect_over_OI": 4,
+        "non_gorenstein_sharp_f0_verified": true,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": true,
+        "trace_form_gram_det": 4096
+      },
+      {
+        "S_kappa_invertible_colon_defect": 1,
+        "S_kappa_over_single_gen_index": 17,
+        "colon_invertibility_defect_index": 8,
+        "conductor_f0": 8,
+        "conductor_sandwich_sharp": true,
+        "degree_n": 4,
+        "dual_trace_inclusion_verified": true,
+        "f_J_sing_lattice_conductor": 4,
+        "f_kappa_conductor_ideal_colon_defect": 8,
+        "f_multiplier_ring_O_J_sing": 4,
+        "field": "Q(zeta_8)",
+        "index_IOK_over_I": 512,
+        "index_OK_over_Of0": 512,
+        "kappa": 3,
+        "non_gorenstein_defect_over_OI": 8,
+        "non_gorenstein_sharp_f0_verified": true,
+        "singular_non_invertible_verified": true,
+        "strict_sharpening_f_J_lt_f0": true,
+        "trace_form_gram_det": 262144
+      }
+    ],
+    "evidence_status": "[Proved] (Theorem M07.1 exact integer HNF + Fraction arithmetic)",
+    "scaled_order_normalization_check_2O4": {
+      "f_I_against_IOK": 4,
+      "f_OI": 4,
+      "ideal": "2 O_4 = 2 Z + 8 Z i subset Z[4i]",
+      "unnormalized_exp_OK_over_I": 8
+    },
+    "sharp_lattice_conductor_overhead": "O(f(I)) with f(I) = exp(I O_K / I) = f(O(I)) | f_0; zero-rejection dual DGS on I^vee (Proposition 38.1), and Regev Proposition B.2 quantum step via BDD on (I O_K)^vee <= I^vee for primal DGS on non-Gorenstein singular I",
+    "theorem_id": "Theorem M07.1"
+  },
+  "ntru_hps_hrss_and_cyclotomic_contrast": {
+    "power_of_two_cyclotomic_ntru_contrast": {
+      "admissible_at_s0_J1_h0": true,
+      "conditional_cm_bishape_complete_log2_gates_ub": 17972283.95,
+      "conditional_cm_bishape_complete_log2_gates_ub_dec": "17972283.95",
+      "conditional_cm_bishape_outer_only_log2_gates_ub": 2018297.96,
+      "conditional_cm_bishape_outer_only_log2_gates_ub_dec": "2018297.96",
+      "heuristic_bkz_beta_hkz_endpoint_log2_gates": 691405.71,
+      "heuristic_real_on_without_bkz_ell2_log2_gates": 5473164.26,
+      "heuristic_without_bkz_ell2_log2_gates": 4993674.79,
+      "n": 512,
+      "proved_real_subfield_subroutine_log2_gates_ub": 19183336.41,
+      "proved_real_subfield_subroutine_log2_gates_ub_dec": "19183336.41",
+      "q": 2048,
+      "ring": "Z[x]/(x^512 + 1)",
+      "sqrt_q": 45.25,
+      "ternary_secret_l2": 22.63
+    },
+    "prime_degree_ntru_hps_hrss": [
+      {
+        "modulus_q": 2048,
+        "parameter_set": "ntruhps2048509",
+        "phi_N_degree": 508,
+        "positive_roots_f_step": 32131,
+        "prime_N": 509,
+        "real_subfield_degree": 254,
+        "real_subfield_degree_factors": {
+          "127": 1,
+          "2": 1
+        },
+        "root_discriminant_Q_zeta_N": 502.79,
+        "sqrt_q": 45.25,
+        "sub_minkowski_l2_below_sqrt_q": true,
+        "ternary_secret_l2_approx": 22.54,
+        "tower_max_step_prime_q_max": 127,
+        "weyl_step_rank_delta_step": 254
+      },
+      {
+        "modulus_q": 2048,
+        "parameter_set": "ntruhps2048677",
+        "phi_N_degree": 676,
+        "positive_roots_f_step": 325,
+        "prime_N": 677,
+        "real_subfield_degree": 338,
+        "real_subfield_degree_factors": {
+          "13": 2,
+          "2": 1
+        },
+        "root_discriminant_Q_zeta_N": 670.5,
+        "sqrt_q": 45.25,
+        "sub_minkowski_l2_below_sqrt_q": true,
+        "ternary_secret_l2_approx": 22.54,
+        "tower_max_step_prime_q_max": 13,
+        "weyl_step_rank_delta_step": 26
+      },
+      {
+        "modulus_q": 4096,
+        "parameter_set": "ntruhps4096821",
+        "phi_N_degree": 820,
+        "positive_roots_f_step": 3321,
+        "prime_N": 821,
+        "real_subfield_degree": 410,
+        "real_subfield_degree_factors": {
+          "2": 1,
+          "41": 1,
+          "5": 1
+        },
+        "root_discriminant_Q_zeta_N": 814.31,
+        "sqrt_q": 64.0,
+        "sub_minkowski_l2_below_sqrt_q": true,
+        "ternary_secret_l2_approx": 31.94,
+        "tower_max_step_prime_q_max": 41,
+        "weyl_step_rank_delta_step": 82
+      },
+      {
+        "modulus_q": 8192,
+        "parameter_set": "ntruhrss701",
+        "phi_N_degree": 700,
+        "positive_roots_f_step": 91,
+        "prime_N": 701,
+        "real_subfield_degree": 350,
+        "real_subfield_degree_factors": {
+          "2": 1,
+          "5": 2,
+          "7": 1
+        },
+        "root_discriminant_Q_zeta_N": 694.47,
+        "sqrt_q": 90.51,
+        "sub_minkowski_l2_below_sqrt_q": true,
+        "ternary_secret_l2_approx": 30.56,
+        "tower_max_step_prime_q_max": 7,
+        "weyl_step_rank_delta_step": 14
+      }
+    ]
+  },
+  "static_ast_hygiene": {
+    "zero_ast_assert": true,
+    "zero_ast_while": true
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "manuscript_commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+  "module": "09_gl4_specht_murphy_ranktwo",
+  "section_1_integral_snf_and_murphy": {
+    "m2_equivariant_splitting_obstruction": {
+      "L22_weyl_lattice_saturated_in_Z36": true,
+      "contraction_c_on_plucker_quadric_q": 3,
+      "gl4_z_equivariant_direct_summand_splitting_exists": false,
+      "index_S2_over_ker_c_plus_Z_q": 3,
+      "snf_L22_to_quotient_S2_mod_Z_q": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        6
+      ],
+      "snf_ker_c_to_quotient_S2_mod_Z_q": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ]
+    },
+    "m_verified": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows": [
+      {
+        "catalan_specht_dim": 1,
+        "dim_Delta_Z_mm00": 6,
+        "dim_S_m_Lambda2_Z4": 6,
+        "leading_pivot_abs_det_P0": 1,
+        "m": 1,
+        "murphy_transition_det": 1,
+        "plucker_relations_rank": 0,
+        "snf_all_ones": true,
+        "ssyt_plus_plucker_abs_det": 1
+      },
+      {
+        "catalan_specht_dim": 2,
+        "dim_Delta_Z_mm00": 20,
+        "dim_S_m_Lambda2_Z4": 21,
+        "leading_pivot_abs_det_P0": 1,
+        "m": 2,
+        "murphy_transition_det": 1,
+        "plucker_relations_rank": 1,
+        "snf_all_ones": true,
+        "ssyt_plus_plucker_abs_det": 1
+      },
+      {
+        "catalan_specht_dim": 5,
+        "dim_Delta_Z_mm00": 50,
+        "dim_S_m_Lambda2_Z4": 56,
+        "leading_pivot_abs_det_P0": 1,
+        "m": 3,
+        "murphy_transition_det": 1,
+        "plucker_relations_rank": 6,
+        "snf_all_ones": true,
+        "ssyt_plus_plucker_abs_det": 1
+      },
+      {
+        "catalan_specht_dim": 14,
+        "dim_Delta_Z_mm00": 105,
+        "dim_S_m_Lambda2_Z4": 126,
+        "leading_pivot_abs_det_P0": 1,
+        "m": 4,
+        "murphy_transition_det": 1,
+        "plucker_relations_rank": 21,
+        "snf_all_ones": true,
+        "ssyt_plus_plucker_abs_det": 1
+      }
+    ],
+    "zero_quotient_torsion_all_primes": true
+  },
+  "section_2_kronecker_howe_and_mix": {
+    "c1_vs_naive_c2_discrepancy_m4_mu3311_j1": true,
+    "donkin_two_part_checked_up_to_m": 25,
+    "five_letter_overlap_threshold_p2_r3": 15,
+    "four_letter_mix_impossible_unconditionally": true,
+    "kostant_howe_checked_up_to_j": 60,
+    "kronecker_word_space_cases_verified": 5,
+    "m5_p2_j3_all_4letter_contents_ker_zero": true,
+    "m8_p2_j7_mu4444_ker_dim": 3,
+    "sharp_m4_p2_j3_mu2222_ker_dim": 1,
+    "specht_survivor_checks": [
+      {
+        "active_specht_layers": [
+          1
+        ],
+        "m": 1,
+        "p": 2
+      },
+      {
+        "active_specht_layers": [],
+        "m": 1,
+        "p": 3
+      },
+      {
+        "active_specht_layers": [],
+        "m": 1,
+        "p": 5
+      },
+      {
+        "active_specht_layers": [
+          1
+        ],
+        "m": 2,
+        "p": 2
+      },
+      {
+        "active_specht_layers": [
+          2
+        ],
+        "m": 2,
+        "p": 3
+      },
+      {
+        "active_specht_layers": [],
+        "m": 2,
+        "p": 5
+      },
+      {
+        "active_specht_layers": [
+          1,
+          3
+        ],
+        "m": 3,
+        "p": 2
+      },
+      {
+        "active_specht_layers": [
+          2
+        ],
+        "m": 3,
+        "p": 3
+      },
+      {
+        "active_specht_layers": [],
+        "m": 3,
+        "p": 5
+      },
+      {
+        "active_specht_layers": [
+          1,
+          3
+        ],
+        "m": 4,
+        "p": 2
+      },
+      {
+        "active_specht_layers": [
+          2
+        ],
+        "m": 4,
+        "p": 3
+      },
+      {
+        "active_specht_layers": [
+          4
+        ],
+        "m": 4,
+        "p": 5
+      },
+      {
+        "active_specht_layers": [
+          1,
+          3
+        ],
+        "m": 5,
+        "p": 2
+      },
+      {
+        "active_specht_layers": [
+          2
+        ],
+        "m": 5,
+        "p": 3
+      },
+      {
+        "active_specht_layers": [
+          4
+        ],
+        "m": 5,
+        "p": 5
+      }
+    ]
+  },
+  "section_3_symplectic_duality_and_g3": {
+    "M_psi_det": 1,
+    "canonical_n2_r10_slopes": {
+      "lemma23_2_tight_gap_ln2_over_2N": 0.173287,
+      "mu_Res_O2_e1_rk2": 0.978006,
+      "mu_X": -0.173287,
+      "mu_Y3_perp_rk1": 1.151293,
+      "mu_Y3_rk3": 0.26824
+    },
+    "construction_23_4_call_and_rank_reductions": {
+      "example_uniform_D": 64,
+      "line_only_vs_form_ambient_rank_ratio_D64": 374.17,
+      "per_level_stage1_weights_baseline": 3,
+      "per_level_stage1_weights_phi13": 2,
+      "prop22_11_J0_form_path_D64": 25293840,
+      "rk_L_D_2_form_path": 1580865,
+      "rk_asai_segre_line_only_D64": 4225,
+      "tower_N128_branch_saving_bits": 4.0947,
+      "tower_N128_weight_branches_baseline": 2187,
+      "tower_N128_weight_branches_phi13": 128
+    },
+    "divided_power_weyl_g1_to_g3_checks_m123": [
+      {
+        "abs_det_Phi_13_Z": 1,
+        "m": 1,
+        "weyl_rank": 4
+      },
+      {
+        "abs_det_Phi_13_Z": 1,
+        "m": 2,
+        "weyl_rank": 10
+      },
+      {
+        "abs_det_Phi_13_Z": 1,
+        "m": 3,
+        "weyl_rank": 20
+      }
+    ],
+    "metric_covariance_rel_err_under_1e_13": true,
+    "phi13_place_dependent_pullback_checks": [
+      {
+        "N": 2,
+        "num_real_places_O_N_half": 1,
+        "twisted_O_N_half_cond_ratio": 1.0,
+        "uncompensated_cond_ratio_m1": 1.0,
+        "uncompensated_cond_ratio_m2": 1.0
+      },
+      {
+        "N": 4,
+        "num_real_places_O_N_half": 2,
+        "twisted_O_N_half_cond_ratio": 1.0,
+        "uncompensated_cond_ratio_m1": 5.828427,
+        "uncompensated_cond_ratio_m2": 33.970563
+      },
+      {
+        "N": 8,
+        "num_real_places_O_N_half": 4,
+        "twisted_O_N_half_cond_ratio": 1.0,
+        "uncompensated_cond_ratio_m1": 25.274142,
+        "uncompensated_cond_ratio_m2": 638.782272
+      },
+      {
+        "N": 16,
+        "num_real_places_O_N_half": 8,
+        "twisted_O_N_half_cond_ratio": 1.0,
+        "uncompensated_cond_ratio_m1": 103.086869,
+        "uncompensated_cond_ratio_m2": 10626.902544
+      }
+    ],
+    "sl2_o2_generators_verified": 7,
+    "stage1_g3_calls_eliminated_fraction": "1/1",
+    "symplectic_rank3_slope_identity_verified": true
+  },
+  "section_4_asai_and_form_obstruction": {
+    "L2_asai_snf_in_actual_L22_weyl_lattice": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "line_only_mu_reduction": {
+      "bounded_away_kappa0_threshold": "3/32",
+      "constant_eta_for_kappa_ge_kappa0": "2/5",
+      "deg_O_N_line_witness": 0.015622,
+      "diagonal_split_hn_jump_checks": [
+        {
+          "clears_3_8_eta_2_5": false,
+          "hn_jump_mu1_minus_mu2": 0.04,
+          "kappa": 0.01
+        },
+        {
+          "clears_3_8_eta_2_5": false,
+          "hn_jump_mu1_minus_mu2": 0.12,
+          "kappa": 0.03
+        },
+        {
+          "clears_3_8_eta_2_5": true,
+          "hn_jump_mu1_minus_mu2": 0.375,
+          "kappa": 0.09375
+        },
+        {
+          "clears_3_8_eta_2_5": true,
+          "hn_jump_mu1_minus_mu2": 1.346574,
+          "kappa": 0.5
+        }
+      ],
+      "from_mu": 6,
+      "general_N_asai_slope_checks": [
+        {
+          "N": 2,
+          "clears_kappa_ge_3_32_at_eta_2_5_in_1_run": true,
+          "clears_kappa_to_0_at_constant_eta": false,
+          "kappa_ge_3_32_hn_jump_floor": 0.375,
+          "mu_O_N_half_W_Asai": -0.606504,
+          "mu_Z_Res_W_Asai": -0.606504,
+          "p2_sublattice_avg_jump_ln2_over_N": 0.346574,
+          "witness_consecutive_hn_jump_ub": 0.06249,
+          "witness_mu1_minus_mu_avg": 0.291175
+        },
+        {
+          "N": 4,
+          "clears_kappa_ge_3_32_at_eta_2_5_in_1_run": true,
+          "clears_kappa_to_0_at_constant_eta": false,
+          "kappa_ge_3_32_hn_jump_floor": 0.375,
+          "mu_O_N_half_W_Asai": -0.389895,
+          "mu_Z_Res_W_Asai": -0.563182,
+          "p2_sublattice_avg_jump_ln2_over_N": 0.173287,
+          "witness_consecutive_hn_jump_ub": 0.06249,
+          "witness_mu1_minus_mu_avg": 0.247853
+        },
+        {
+          "N": 8,
+          "clears_kappa_ge_3_32_at_eta_2_5_in_1_run": true,
+          "clears_kappa_to_0_at_constant_eta": false,
+          "kappa_ge_3_32_hn_jump_floor": 0.375,
+          "mu_O_N_half_W_Asai": -0.281591,
+          "mu_Z_Res_W_Asai": -0.541521,
+          "p2_sublattice_avg_jump_ln2_over_N": 0.086643,
+          "witness_consecutive_hn_jump_ub": 0.06249,
+          "witness_mu1_minus_mu_avg": 0.226192
+        },
+        {
+          "N": 16,
+          "clears_kappa_ge_3_32_at_eta_2_5_in_1_run": true,
+          "clears_kappa_to_0_at_constant_eta": false,
+          "kappa_ge_3_32_hn_jump_floor": 0.375,
+          "mu_O_N_half_W_Asai": -0.227439,
+          "mu_Z_Res_W_Asai": -0.530691,
+          "p2_sublattice_avg_jump_ln2_over_N": 0.043322,
+          "witness_consecutive_hn_jump_ub": 0.06249,
+          "witness_mu1_minus_mu_avg": 0.215362
+        },
+        {
+          "N": 128,
+          "clears_kappa_ge_3_32_at_eta_2_5_in_1_run": true,
+          "clears_kappa_to_0_at_constant_eta": false,
+          "kappa_ge_3_32_hn_jump_floor": 0.375,
+          "mu_O_N_half_W_Asai": -0.180056,
+          "mu_Z_Res_W_Asai": -0.521214,
+          "p2_sublattice_avg_jump_ln2_over_N": 0.005415,
+          "witness_consecutive_hn_jump_ub": 0.06249,
+          "witness_mu1_minus_mu_avg": 0.205885
+        }
+      ],
+      "hn_jump_floor_at_kappa0_4kappa0": 0.375,
+      "kappa_to_zero_requires_eta_O_kappa": true,
+      "place_asymmetric_delta010_hn_jump": 0.4,
+      "threshold_3_16_eta_half": 0.09375,
+      "threshold_3_8_eta_const": 0.15,
+      "to_mu": 2,
+      "uniform_single_run_all_N_for_kappa_ge_3_32": true,
+      "witness_consecutive_hn_jump_ub_ln_2113_1985": 0.06249,
+      "witness_r_t": [
+        2.0,
+        "31/64"
+      ],
+      "witness_saturated_rank2_snf": [
+        1,
+        1
+      ]
+    },
+    "min_singular_value_intertwiner_sys": 2.0,
+    "saturated_weyl_ranks": [
+      {
+        "dim_Sym_m_W_Asai": 4,
+        "dim_saturated_Segre": 4,
+        "m": 1
+      },
+      {
+        "dim_Sym_m_W_Asai": 10,
+        "dim_saturated_Segre": 9,
+        "m": 2
+      },
+      {
+        "dim_Sym_m_W_Asai": 20,
+        "dim_saturated_Segre": 16,
+        "m": 3
+      },
+      {
+        "dim_Sym_m_W_Asai": 35,
+        "dim_saturated_Segre": 25,
+        "m": 4
+      },
+      {
+        "dim_Sym_m_W_Asai": 56,
+        "dim_saturated_Segre": 36,
+        "m": 5
+      },
+      {
+        "dim_Sym_m_W_Asai": 84,
+        "dim_saturated_Segre": 49,
+        "m": 6
+      }
+    ],
+    "segre_quadric_verified": true,
+    "sl2_x_sl2_linear_form_intertwiner_dim": 0,
+    "sym2_w_asai_casimir_spectrum": [
+      0,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "target_hermitian_casimir_spectrum": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "w_asai_snf_in_Z6": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}
